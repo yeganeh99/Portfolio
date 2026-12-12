@@ -163,6 +163,11 @@ body, body *:not(svg):not(path){font-style:normal !important;font-family:Futura,
 .oz-hero-ph .dev{position:relative;z-index:2;transform:scale(1.12);transform-origin:center bottom;box-shadow:24px 40px 60px -20px rgba(74,52,28,.45),60px 80px 120px -30px rgba(74,52,28,.28)!important}
 .oz-floor{position:absolute;z-index:1;left:50%;bottom:-18px;width:120%;height:46px;transform:translateX(-40%);background:radial-gradient(ellipse at center,rgba(74,52,28,.35),rgba(74,52,28,0) 70%);filter:blur(6px)}
 @media (max-width:760px){.oz-hero{padding:80px 20px 80px}.oz-hero h1{font-size:88px}.oz-hero-ph .dev{transform:none}}
+/* Very small, slow bounce on the phones */
+@keyframes ozBob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.ozone-page .dev{animation:ozBob 4s ease-in-out infinite}
+.oz-sv .sv-row:nth-child(even) .dev{animation-delay:-2s}
+@media (prefers-reduced-motion:reduce){.ozone-page .dev{animation:none}}
 /* Warm luxury dark: espresso ground, candle-like glow, fine gold line */
 .oz-lux{position:relative;overflow:hidden;background:#1E1813!important}
 .oz-lux>*{position:relative}
