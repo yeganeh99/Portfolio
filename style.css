@@ -1386,28 +1386,98 @@ img {
 
 /* ========================================
    OZONE PROJECT CARD COVER
+   A small version of the case study's hero
 ======================================== */
 
+@font-face {
+    font-family: 'Cormorant Garamond';
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+    src: url(Assets/ozoned/fonts/cormorant-garamond-latin-300-normal.woff2) format('woff2');
+}
+
 .oz-cover {
+    position: relative;
+    container-type: inline-size;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 4%;
+    padding: 0 8% 0 9%;
+    color: #2B2119;
     background:
-        radial-gradient(ellipse 60% 70% at 50% 20%, #FBF3E6 0%, rgba(251, 243, 230, 0) 70%),
+        radial-gradient(ellipse 55% 75% at 70% 30%, #FBF3E6 0%, rgba(251, 243, 230, 0) 70%),
         linear-gradient(160deg, #EFE4D3 0%, #E6D7C1 55%, #D9C6AB 100%);
+    transition: transform 0.7s ease;
+}
+
+.project-card:hover .oz-cover {
+    transform: scale(1.04);
+}
+
+.oz-cover::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 38%;
+    background: linear-gradient(180deg, rgba(217, 198, 171, 0), rgba(196, 171, 138, 0.45));
+    pointer-events: none;
+}
+
+.oz-cover-leaves {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 80%;
+    height: 100%;
+    opacity: 0.13;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+}
+
+.oz-cover-txt {
+    position: relative;
+    z-index: 1;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.oz-cover-eyebrow {
+    margin: 0 0 4cqw;
+    font: 500 2.1cqw/1 Futura, "Futura PT", Jost, "Century Gothic", sans-serif;
+    letter-spacing: 0.06em;
+    color: #8A6C48;
+}
+
+.oz-cover-title {
+    margin: 0;
+    font: 300 17cqw/0.9 'Cormorant Garamond', serif;
+    letter-spacing: -0.02em;
+    color: #2B2119;
+}
+
+.oz-cover-sub {
+    margin: 3cqw 0 0;
+    max-width: 30cqw;
+    font: 300 3.4cqw/1.35 'Cormorant Garamond', serif;
+    color: #5A4A3A;
 }
 
 .oz-cover-phone {
+    position: relative;
+    z-index: 1;
     flex: none;
-    width: 34%;
+    width: 30%;
     aspect-ratio: 390 / 844;
-    border-radius: 18px;
+    border-radius: 4.5cqw;
     overflow: hidden;
     background-color: #000;
     box-shadow:
-        0 0 0 5px #1A1714,
-        0 18px 36px rgba(74, 52, 28, 0.35);
-}
-
-.oz-cover-phone:nth-child(2) {
-    margin-top: 9%;
+        0 0 0 1cqw #0A0A0A,
+        0 0 0 1.6cqw #A9A59F,
+        3cqw 5cqw 8cqw -2cqw rgba(74, 52, 28, 0.45);
 }
 
 .project-card .project-image .oz-cover-phone img {
