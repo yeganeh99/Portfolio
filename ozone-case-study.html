@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ozone — UI Design Case Study · Yeganeh Ghasemi</title>
-<meta name="description" content="UI design case study: Ozone, a booking app for an aesthetics studio. Booking beauty treatments — calm, trusted, and in five steps.">
+<title>Ozone — UX Design Case Study · Yeganeh Ghasemi</title>
+<meta name="description" content="UX design case study: Ozone, a booking app for an aesthetics studio. Booking beauty treatments — calm, trusted, and in five steps.">
 
 <!-- Site fonts, styles and script (for the header and navigation) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
 
@@ -54,20 +55,21 @@
 
 body{margin:0;background:#F4EEE3}
 a{color:#7A6444}a:hover{color:#5C4A30}
-.ch{font:500 13px/1 Manrope,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#7A6444;margin:0 0 18px;display:flex;align-items:center;gap:14px}
-.ch:after{content:"";flex:0 0 64px;height:1px;background:currentColor;opacity:.5}
+.ch{font:500 15px/1.3 Manrope,sans-serif;color:#7A6444;margin:0 0 14px}
 .h2{font:300 60px/1.02 'Cormorant Garamond',serif;color:#1A1714;margin:0;letter-spacing:-.01em}
 .p{font:400 17px/1.75 Manrope,sans-serif;color:#4A433B;margin:0}
 .sm{font:400 15px/1.65 Manrope,sans-serif;color:#4A433B;margin:0}
 .sec{padding:120px 24px;box-sizing:border-box}
 .wrap{max-width:1160px;margin:0 auto}
-.dev{position:relative;padding:10px;border-radius:52px;background:linear-gradient(150deg,#F1ECE4 0%,#C3BCB0 42%,#8F887D 100%);box-shadow:0 40px 80px rgba(0,0,0,.32),inset 0 0 0 1px rgba(255,255,255,.55);flex:none}
-.dev:before{content:"";position:absolute;left:-3px;top:140px;width:3px;height:52px;border-radius:2px 0 0 2px;background:#A39C90;box-shadow:0 70px 0 #A39C90}
-.dev:after{content:"";position:absolute;right:-3px;top:180px;width:3px;height:84px;border-radius:0 2px 2px 0;background:#A39C90}
-.scr{position:relative;width:260px;height:563px;border-radius:43px;overflow:hidden;background:#000;box-shadow:0 0 0 4px #0A0A0A}
+/* iPhone 17 Pro mockup: metal rim, black bezel, Dynamic Island, side buttons */
+.dev{position:relative;padding:9px;border-radius:56px;background:linear-gradient(160deg,#E4E1DC 0%,#A9A59F 18%,#6E6B66 42%,#55524E 58%,#9C9892 82%,#D6D2CC 100%);box-shadow:0 50px 90px -20px rgba(0,0,0,.45),0 18px 36px -12px rgba(0,0,0,.35),inset 0 0 0 1px rgba(255,255,255,.35),inset 0 0 2px 1px rgba(0,0,0,.4);flex:none}
+.dev:before{content:"";position:absolute;left:-3px;top:150px;width:3px;height:44px;border-radius:2px 0 0 2px;background:linear-gradient(90deg,#5E5B57,#A9A59F);box-shadow:0 56px 0 0 #8E8A84}
+.dev:after{content:"";position:absolute;right:-3px;top:170px;width:3px;height:72px;border-radius:0 2px 2px 0;background:linear-gradient(270deg,#5E5B57,#A9A59F)}
+.scr{position:relative;width:260px;height:563px;border-radius:47px;overflow:hidden;background:#000;box-shadow:0 0 0 5px #050505,0 0 0 6px #1E1E1E}
+.scr:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(125deg,rgba(255,255,255,.07) 0%,rgba(255,255,255,0) 32%);z-index:3}
 /* Scale every screen to the phone width so side margins match the Figma frames (no side cropping) */
 .scr img.full{width:100%;height:auto;display:block}
-.isl{position:absolute;top:10px;left:50%;margin-left:-38px;width:76px;height:22px;border-radius:11px;background:#000;z-index:2}
+.isl{position:absolute;top:9px;left:50%;margin-left:-40px;width:80px;height:23px;border-radius:12px;background:#000;z-index:2}
 .scale{width:390px;height:844px;transform:scale(.6667);transform-origin:top left}
 .rn{font:300 italic 46px/1 'Cormorant Garamond',serif;color:#7A6444}
 .li{display:flex;gap:12px;font:400 15px/1.55 Manrope,sans-serif;color:#4A433B;padding:12px 0;border-top:1px solid #DDD2BF}
@@ -89,6 +91,81 @@ a{color:#7A6444}a:hover{color:#5C4A30}
 .s-Confirm .rw span:last-child{color:#F2EBDB;font-weight:500}
 .s-Confirm .ni{width:52px;height:52px;border-radius:26px;display:flex;align-items:center;justify-content:center;color:#F2EBDB}
 img{max-width:100%}
+.oz-brief .ob{padding:30px 32px 30px 0;border-bottom:1px solid #DDD2BF}
+.oz-brief .ob-l{font:600 12px/1 Manrope,sans-serif;letter-spacing:0;text-transform:none;color:#7A6444;margin:0 0 12px}
+.oz-brief .ob-t{font:400 17px/1.65 Manrope,sans-serif;color:#1A1714;margin:0}
+.oz-problems .op{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,1fr);gap:48px;align-items:center;padding:40px 0;border-top:1px solid #1A1714}
+.oz-problems .op img{width:100%;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.12)}
+.oz-problems .op-h{font:400 30px/1.2 Manrope,sans-serif;letter-spacing:-.01em;color:#1A1714;margin:0 0 14px}
+.oz-problems .ob-l{font:600 12px/1 Manrope,sans-serif;letter-spacing:0;text-transform:none;color:#7A6444;margin:0 0 12px}
+.oz-problems .ob-t{font:400 17px/1.65 Manrope,sans-serif;color:#4A433B;margin:0}
+@media (max-width:760px){.oz-problems .op{grid-template-columns:1fr}}
+.oz-problems .op-text{grid-template-columns:minmax(0,1.4fr) minmax(280px,1fr)}
+.oz-problems .op-num{font:200 120px/1 Manrope,sans-serif;color:#7A6444;margin:0;opacity:.6}
+.oz-cmp .cmp{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr);gap:64px;align-items:start;border-top:1px solid #1A1714;padding-top:40px}
+.oz-cmp figure{margin:0}
+.oz-cmp .cmp-cur{width:100%;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.12);margin-bottom:28px}
+.oz-cmp .dev{width:fit-content;margin-bottom:36px!important}
+.oz-cmp .ob-l{font:600 12px/1 Manrope,sans-serif;letter-spacing:0;text-transform:none;color:#7A6444;margin:0 0 18px}
+.oz-cmp .ob-t{font:400 17px/1.65 Manrope,sans-serif;color:#4A433B;margin:0}
+@media (max-width:760px){.oz-cmp .cmp{grid-template-columns:1fr}}
+.oz-cmp .cmp-note{background:#FBF7F0;border:1px solid #DDD2BF;border-radius:22px;padding:36px}
+.oz-cmp .op-h{font:400 30px/1.2 Manrope,sans-serif;letter-spacing:-.01em;color:#1A1714;margin:0 0 14px}
+.oz-sv .sv-row{display:flex;flex-wrap:wrap;gap:48px 96px;align-items:center;padding:56px 0;border-top:1px solid #DDD2BF}
+.oz-sv .sv-row .dev{margin:0 auto}
+.oz-sv .sv-rev{flex-direction:row-reverse}
+.oz-sv .sv-text{flex:1 1 420px;min-width:0}
+.oz-sv .ob-l{font:600 12px/1 Manrope,sans-serif;letter-spacing:0;text-transform:none;color:#7A6444;margin:0 0 22px}
+.oz-sv .sv-solves{font:400 30px/1.2 Manrope,sans-serif;letter-spacing:-.01em;color:#1A1714;margin:0 0 14px}
+.oz-sv .sv-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.oz-sv .sv-chip{font:500 13px/1 Manrope,sans-serif;color:#F2EBDB;background:#1A1714;border-radius:999px;padding:10px 14px}
+.oz-sv .sv-list{list-style:none;margin:0;padding:0}
+.oz-sv .sv-list li{font:400 16px/1.6 Manrope,sans-serif;color:#4A433B;padding:12px 0 12px 22px;border-top:1px solid #DDD2BF;position:relative}
+.oz-sv .sv-list li:before{content:"";position:absolute;left:0;top:22px;width:8px;height:1px;background:#7A6444}
+@media (max-width:760px){.oz-sv .sv-rev{flex-direction:column}}
+.oz-flow{color:#F2EBDB}
+.oz-flow .ch{color:#C0A98A}
+.oz-flow .fl-grid{display:flex;flex-wrap:wrap;gap:56px 96px;align-items:center}
+.oz-flow .fl-grid>div:first-child{flex:1 1 380px}
+.oz-flow .fl-h{font:300 46px/1.12 Manrope,sans-serif;letter-spacing:-.02em;color:#F2EBDB;margin:0 0 36px;max-width:520px}
+.oz-flow .fl-steps{list-style:none;margin:0 0 28px;padding:0;max-width:460px}
+.oz-flow .fl-steps li{display:flex;gap:18px;align-items:baseline;padding:14px 0;border-top:1px solid #2E2A25;opacity:.4;transition:opacity .4s}
+.oz-flow .fl-steps li.on{opacity:1}
+.oz-flow .fl-n{font:500 12px/1 Manrope,sans-serif;letter-spacing:0;color:#C0A98A}
+.oz-flow .fl-steps b{display:block;font:500 17px/1.3 Manrope,sans-serif;color:#F2EBDB;margin-bottom:2px}
+.oz-flow .fl-steps span span,.oz-flow .fl-steps li>span:last-child{font:400 15px/1.5 Manrope,sans-serif;color:#B9B0A3}
+.oz-flow .fl-btn{font:500 13px/1 Manrope,sans-serif;color:#F2EBDB;background:transparent;border:1px solid #4C4740;border-radius:999px;padding:11px 18px;cursor:pointer}
+.oz-flow .fl-btn:hover{border-color:#C0A98A}
+.oz-flow .scr{position:relative}
+.oz-flow .fl-s{position:absolute;inset:0;width:100%;height:auto;display:block;opacity:0;transform:translateX(18px);transition:opacity .5s ease,transform .5s ease}
+.oz-flow .fl-s.on{opacity:1;transform:none;z-index:1}
+.oz-flow .fl-s.out{opacity:0;transform:translateX(-18px)}
+.oz-flow .fl-tap{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:rgba(242,235,219,.55);box-shadow:0 0 0 2px rgba(242,235,219,.9);opacity:0;z-index:4;pointer-events:none;transition:left .5s ease,top .5s ease}
+.oz-flow .fl-tap.press{animation:flTap .6s ease}
+@keyframes flTap{0%{opacity:0;transform:scale(1.4)}30%{opacity:1;transform:scale(1)}60%{opacity:1;transform:scale(.8)}100%{opacity:0;transform:scale(1.2)}}
+/* Page typeface: Futura (Jost as the web fallback where Futura isn't installed). Screens are images and stay unchanged. */
+body, body *:not(svg):not(path){font-style:normal !important;font-family:Futura,"Futura PT","Futura Std",Jost,"Century Gothic",sans-serif !important}
+/* Hero: warm spa light, soft leaf shadows, one phone */
+.oz-hero{position:relative;overflow:hidden;background:radial-gradient(ellipse 55% 75% at 70% 30%,#FBF3E6 0%,rgba(251,243,230,0) 70%),linear-gradient(160deg,#EFE4D3 0%,#E6D7C1 55%,#D9C6AB 100%);color:#2B2119;padding:120px 24px 110px}
+.oz-hero:before{content:"";position:absolute;top:-10%;left:38%;width:34%;height:120%;border-radius:999px 999px 0 0;background:radial-gradient(ellipse at 50% 30%,rgba(255,246,228,.85),rgba(255,246,228,0) 70%);filter:blur(18px);pointer-events:none}
+.oz-hero:after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(180deg,rgba(217,198,171,0),rgba(196,171,138,.45));pointer-events:none}
+.oz-leaves{position:absolute;top:0;right:0;width:80%;height:100%;opacity:.13;mix-blend-mode:multiply;pointer-events:none}
+.oz-hero-in{position:relative;z-index:1;max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:56px 80px}
+.oz-hero-txt{flex:1 1 420px}
+.oz-eyebrow{font:500 13px/1 Manrope;color:#8A6C48;margin:0 0 26px;letter-spacing:.06em}
+.oz-hero h1{font:300 128px/.9 'Cormorant Garamond',serif;letter-spacing:-.02em;margin:0;color:#2B2119}
+.oz-sub{font:300 26px/1.35 'Cormorant Garamond',serif;color:#5A4A3A;margin:22px 0 0;max-width:460px}
+.oz-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:44px 0 0;max-width:460px;border-top:1px solid rgba(90,74,58,.25)}
+.oz-meta div{padding:16px 0;border-bottom:1px solid rgba(90,74,58,.25)}
+.oz-meta dt{font:500 12px/1 Manrope;color:#8A6C48;margin:0 0 8px}
+.oz-meta dd{font:500 16px/1.3 Manrope;margin:0;color:#2B2119}
+.oz-hero-ph{flex:0 1 auto;position:relative;margin:0 auto;padding:0 40px}
+.oz-hero-ph .dev{position:relative;z-index:2;transform:scale(1.12);transform-origin:center bottom;box-shadow:24px 40px 60px -20px rgba(74,52,28,.45),60px 80px 120px -30px rgba(74,52,28,.28)!important}
+.oz-floor{position:absolute;z-index:1;left:50%;bottom:-18px;width:120%;height:46px;transform:translateX(-40%);background:radial-gradient(ellipse at center,rgba(74,52,28,.35),rgba(74,52,28,0) 70%);filter:blur(6px)}
+@media (max-width:760px){.oz-hero{padding:80px 20px 80px}.oz-hero h1{font-size:88px}.oz-hero-ph .dev{transform:none}}
+/* Warm luxury dark: espresso ground, candle-like glow, fine gold line */
+.oz-lux{position:relative;overflow:hidden;background:#1E1813!important}
+.oz-lux>*{position:relative}
 </style>
 </head>
 <body>
@@ -108,48 +185,118 @@ img{max-width:100%}
 
 <main class="ozone-page" style="font-family: Manrope, sans-serif; color: #1A1714; background: #F4EEE3">
 
-<header style="background: #000; color: #F2EBDB; padding: 80px 24px 0; box-sizing: border-box; overflow: hidden; text-align: center">
-<p style="font: 500 12px/1 Manrope; letter-spacing: .4em; color: #C0A98A; margin: 0 0 30px">A UI DESIGN CASE STUDY</p>
-<h1 style="font: 300 168px/.85 'Cormorant Garamond', serif; margin: 0; letter-spacing: -.02em">Ozone</h1>
-<p style="font: 300 italic 30px/1.3 'Cormorant Garamond', serif; color: #D6CEC2; margin: 22px auto 0; max-width: 640px">Booking beauty treatments — calm, trusted, and in five steps.</p>
-<div style="display: flex; flex-wrap: wrap; justify-content: center; margin: 44px auto 0; max-width: 820px; border-top: 1px solid #2E2A25; border-bottom: 1px solid #2E2A25">
-<div style="flex: 1 1 180px; padding: 20px 12px"><p style="font: 500 11px/1 Manrope; letter-spacing: .2em; color: #8C8478; margin: 0 0 8px">ROLE</p><p style="font: 500 15px/1.3 Manrope; margin: 0">UI Designer</p></div>
-<div style="flex: 1 1 180px; padding: 20px 12px; border-left: 1px solid #2E2A25"><p style="font: 500 11px/1 Manrope; letter-spacing: .2em; color: #8C8478; margin: 0 0 8px">TIMELINE</p><p style="font: 500 15px/1.3 Manrope; margin: 0">2 weeks</p></div>
-<div style="flex: 1 1 180px; padding: 20px 12px; border-left: 1px solid #2E2A25"><p style="font: 500 11px/1 Manrope; letter-spacing: .2em; color: #8C8478; margin: 0 0 8px">PLATFORM</p><p style="font: 500 15px/1.3 Manrope; margin: 0">iOS · iPhone 17</p></div>
-<div style="flex: 1 1 180px; padding: 20px 12px; border-left: 1px solid #2E2A25"><p style="font: 500 11px/1 Manrope; letter-spacing: .2em; color: #8C8478; margin: 0 0 8px">TOOLS</p><p style="font: 500 15px/1.3 Manrope; margin: 0">Figma</p></div>
+<header class="oz-hero">
+<svg class="oz-leaves" viewBox="0 0 1100 800" preserveAspectRatio="xMaxYMin slice" aria-hidden="true"><defs><filter id="lb" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter></defs><g fill="#5E4B36" filter="url(#lb)"><path d="M860.0,-60.0 L833.9,20.3 L803.2,99.0 L767.9,175.7 L728.3,250.3 L684.4,322.4 L636.4,391.9 L584.4,458.4 L528.6,521.8 L469.2,581.9" stroke="#5E4B36" stroke-width="2.5" fill="none"/><ellipse cx="838.4" cy="66.3" rx="46.2" ry="6.4" transform="rotate(84.4 838.4 66.3)"/><ellipse cx="804.2" cy="47.5" rx="40.3" ry="5.6" transform="rotate(137.5 804.2 47.5)"/><ellipse cx="805.8" cy="142.8" rx="43.9" ry="5.3" transform="rotate(86.6 805.8 142.8)"/><ellipse cx="779.9" cy="120.3" rx="31.6" ry="7.4" transform="rotate(137.5 779.9 120.3)"/><ellipse cx="760.3" cy="222.3" rx="47.2" ry="7.9" transform="rotate(99.3 760.3 222.3)"/><ellipse cx="734.0" cy="198.2" rx="40.8" ry="5.5" transform="rotate(146.5 734.0 198.2)"/><ellipse cx="725.7" cy="281.2" rx="31.0" ry="5.6" transform="rotate(94.9 725.7 281.2)"/><ellipse cx="703.9" cy="268.6" rx="30.5" ry="6.4" transform="rotate(143.2 703.9 268.6)"/><ellipse cx="682.2" cy="361.4" rx="39.1" ry="6.9" transform="rotate(93.2 682.2 361.4)"/><ellipse cx="648.1" cy="342.8" rx="41.6" ry="6.4" transform="rotate(150.7 648.1 342.8)"/><ellipse cx="633.0" cy="439.2" rx="47.4" ry="7.5" transform="rotate(94.0 633.0 439.2)"/><ellipse cx="603.6" cy="405.5" rx="35.5" ry="5.7" transform="rotate(157.3 603.6 405.5)"/><ellipse cx="568.0" cy="498.6" rx="43.4" ry="6.2" transform="rotate(112.2 568.0 498.6)"/><ellipse cx="549.2" cy="469.2" rx="36.8" ry="7.9" transform="rotate(162.9 549.2 469.2)"/><ellipse cx="510.3" cy="564.3" rx="46.2" ry="5.2" transform="rotate(113.3 510.3 564.3)"/><ellipse cx="457.3" cy="617.2" rx="37.3" ry="6.7" transform="rotate(108.7 457.3 617.2)"/><ellipse cx="430.2" cy="596.7" rx="41.8" ry="6.0" transform="rotate(159.2 430.2 596.7)"/><path d="M800.0,180.0 L721.1,208.7 L639.9,230.5 L557.2,245.1 L473.5,252.4 L389.5,252.4" stroke="#5E4B36" stroke-width="2.5" fill="none"/><ellipse cx="690.0" cy="229.1" rx="37.2" ry="7.8" transform="rotate(146.8 690.0 229.1)"/><ellipse cx="678.9" cy="204.9" rx="42.4" ry="5.0" transform="rotate(185.2 678.9 204.9)"/><ellipse cx="605.9" cy="255.0" rx="41.9" ry="5.6" transform="rotate(144.2 605.9 255.0)"/><ellipse cx="594.5" cy="217.3" rx="47.2" ry="7.3" transform="rotate(196.1 594.5 217.3)"/><ellipse cx="525.0" cy="263.0" rx="36.9" ry="8.0" transform="rotate(150.9 525.0 263.0)"/><ellipse cx="513.2" cy="234.9" rx="45.1" ry="7.9" transform="rotate(193.0 513.2 234.9)"/><ellipse cx="448.4" cy="269.3" rx="30.3" ry="5.6" transform="rotate(146.0 448.4 269.3)"/><ellipse cx="439.9" cy="229.8" rx="40.5" ry="6.7" transform="rotate(213.9 439.9 229.8)"/><ellipse cx="353.1" cy="262.4" rx="37.7" ry="5.0" transform="rotate(164.7 353.1 262.4)"/><ellipse cx="352.1" cy="228.3" rx="44.5" ry="6.2" transform="rotate(212.8 352.1 228.3)"/><path d="M980.0,40.0 L968.9,119.2 L961.2,198.9 L957.0,278.7 L956.3,358.7 L959.1,438.7 L965.4,518.4 L975.1,597.8 L988.3,676.8" stroke="#5E4B36" stroke-width="2.5" fill="none"/><ellipse cx="980.1" cy="158.8" rx="41.1" ry="5.0" transform="rotate(74.2 980.1 158.8)"/><ellipse cx="948.8" cy="154.8" rx="40.9" ry="5.4" transform="rotate(119.4 948.8 154.8)"/><ellipse cx="976.6" cy="227.4" rx="32.4" ry="6.2" transform="rotate(61.7 976.6 227.4)"/><ellipse cx="942.9" cy="229.2" rx="35.4" ry="5.7" transform="rotate(121.0 942.9 229.2)"/><ellipse cx="973.0" cy="307.4" rx="32.8" ry="6.9" transform="rotate(60.9 973.0 307.4)"/><ellipse cx="937.7" cy="316.1" rx="42.0" ry="6.2" transform="rotate(117.4 937.7 316.1)"/><ellipse cx="967.5" cy="387.5" rx="30.8" ry="5.3" transform="rotate(68.7 967.5 387.5)"/><ellipse cx="942.2" cy="390.2" rx="34.5" ry="7.2" transform="rotate(114.2 942.2 390.2)"/><ellipse cx="981.5" cy="478.7" rx="45.8" ry="6.5" transform="rotate(60.8 981.5 478.7)"/><ellipse cx="941.9" cy="481.6" rx="46.3" ry="7.9" transform="rotate(111.8 941.9 481.6)"/><ellipse cx="987.7" cy="553.3" rx="41.4" ry="6.8" transform="rotate(57.3 987.7 553.3)"/><ellipse cx="958.3" cy="551.4" rx="33.7" ry="7.7" transform="rotate(102.2 958.3 551.4)"/><ellipse cx="992.9" cy="630.5" rx="37.2" ry="5.7" transform="rotate(61.4 992.9 630.5)"/><ellipse cx="969.5" cy="632.3" rx="34.9" ry="6.6" transform="rotate(99.2 969.5 632.3)"/><ellipse cx="1015.0" cy="713.7" rx="45.6" ry="7.9" transform="rotate(54.2 1015.0 713.7)"/><path d="M760.0,420.0 L698.7,471.4 L640.9,526.7 L586.9,585.7 L536.8,648.1" stroke="#5E4B36" stroke-width="2.5" fill="none"/><ellipse cx="686.8" cy="509.9" rx="40.2" ry="5.4" transform="rotate(107.2 686.8 509.9)"/><ellipse cx="671.3" cy="484.3" rx="30.3" ry="7.7" transform="rotate(154.8 671.3 484.3)"/><ellipse cx="636.1" cy="556.7" rx="30.4" ry="6.9" transform="rotate(99.1 636.1 556.7)"/><ellipse cx="601.2" cy="542.6" rx="42.8" ry="6.0" transform="rotate(158.2 601.2 542.6)"/><ellipse cx="578.4" cy="621.2" rx="36.4" ry="5.1" transform="rotate(103.5 578.4 621.2)"/><ellipse cx="533.4" cy="694.0" rx="46.0" ry="6.1" transform="rotate(94.3 533.4 694.0)"/></g></svg>
+<div class="oz-hero-in">
+<div class="oz-hero-txt">
+<p class="oz-eyebrow">A UX design case study · Concept</p>
+<h1>Ozone</h1>
+<p class="oz-sub">A booking app for a beauty studio, redesigned from the booking flow on its website.</p>
+<dl class="oz-meta">
+<div><dt>Role</dt><dd>UX Designer</dd></div>
+<div><dt>Timeline</dt><dd>2 weeks</dd></div>
+<div><dt>Platform</dt><dd>iOS · iPhone 17 Pro</dd></div>
+<div><dt>Tools</dt><dd>Figma</dd></div>
+</dl>
 </div>
-<div style="display: flex; justify-content: center; align-items: flex-end; gap: 0; margin: 72px auto -150px; max-width: 980px">
-<div class="dev" style="transform: rotate(-7deg) translate(40px, 30px)"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/summary.png" alt="Treatment summary screen"></div></div>
-<div class="dev" style="z-index: 2; transform: translateY(-20px)"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/home.png" alt="Ozone home screen"></div></div>
-<div class="dev" style="transform: rotate(7deg) translate(-40px, 30px)"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/personnel.png" alt="Choose a specialist screen"></div></div>
+<div class="oz-hero-ph">
+<div class="dev"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/home.png" alt="Ozone home screen"></div></div>
+<span class="oz-floor" aria-hidden="true"></span>
+</div>
 </div>
 </header>
 
-<section class="sec" style="padding-top: 230px">
-<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px 80px; align-items: start">
-<div><p class="ch">I · Overview</p><h2 class="h2">A studio app that feels like <em>the studio</em></h2></div>
-<div style="display: flex; flex-direction: column; gap: 20px; padding-top: 34px">
-<p style="font: 300 26px/1.45 'Cormorant Garamond', serif; color: #1A1714; margin: 0">Ozone is a booking app for an aesthetics studio offering lashes, laser, Botox, lip filler and skincare.</p>
-<p class="p">Choosing who touches your face is personal, so the app has two jobs: <strong>feel as premium as the studio</strong>, and <strong>give clients enough confidence to book and pay</strong>. I designed the booking flow from the home screen to a confirmed appointment.</p>
+<section class="sec oz-brief" style="padding-top: 230px">
+<div class="wrap">
+<p class="ch">The brief</p>
+<h2 style="font: 300 52px/1.1 Manrope, sans-serif; letter-spacing: -.02em; color: #1A1714; margin: 0 0 48px; max-width: 860px">Redesigning a website's booking flow as an iPhone app.</h2>
+<p style="font: 400 18px/1.6 Manrope, sans-serif; color: #4A433B; margin: -24px 0 40px; max-width: 680px">Choosing who touches your face is personal, so the app has two jobs: feel as premium as the studio, and give clients enough confidence to book and pay.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0; border-top: 1px solid #1A1714">
+<div class="ob"><p class="ob-l">The client</p><p class="ob-t">Ozone, a fictional aesthetics studio offering lashes, laser, Botox, lip filler and skincare.</p></div>
+<div class="ob"><p class="ob-l">The situation</p><p class="ob-t">The studio already has a website. To book, clients are sent to a separate third-party page that doesn't look or feel like the brand.</p></div>
+<div class="ob"><p class="ob-l">The ask</p><p class="ob-t">Take the website's booking flow and redesign it as an iPhone app, so clients can go from browsing to a confirmed, paid appointment without leaving Ozone.</p></div>
+<div class="ob"><p class="ob-l">The audience</p><p class="ob-t">New and returning clients who want to know who will treat them, and what it costs, before they pay.</p></div>
+<div class="ob"><p class="ob-l">Deliverables</p><p class="ob-t">The redesigned booking flow, from the home screen to confirmation, in high fidelity.</p></div>
+<div class="ob"><p class="ob-l">Constraints</p><p class="ob-t">iPhone 17 Pro · iOS · Figma · 2 weeks.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec oz-flow oz-lux">
+<div class="wrap fl-grid">
+<div>
+<p class="ch">The flow in 20 seconds</p>
+<h2 class="fl-h">From browsing to booked, in six screens.</h2>
+<ol class="fl-steps" id="flSteps"><li class=on><span class="fl-n">1</span><span><b>Home</b>Pick a treatment</span></li><li><span class="fl-n">2</span><span><b>Summary</b>See the steps and reviews</span></li><li><span class="fl-n">3</span><span><b>Specialist</b>Compare and choose</span></li><li><span class="fl-n">4</span><span><b>Date &amp; time</b>Pick a slot, see the total</span></li><li><span class="fl-n">5</span><span><b>Payment</b>Pay in one tap</span></li><li><span class="fl-n">6</span><span><b>Confirm</b>You're booked</span></li></ol>
+<button class="fl-btn" id="flBtn" type="button" aria-pressed="false">Pause</button>
+</div>
+<div class="dev" style="margin: 0 auto"><div class="scr" id="flScr"><div class="isl"></div><img class="fl-s on" src="Assets/ozoned/images/home.png" alt="Home screen"><img class="fl-s" src="Assets/ozoned/images/summary.png" alt="Summary screen"><img class="fl-s" src="Assets/ozoned/images/personnel.png" alt="Specialist screen"><img class="fl-s" src="Assets/ozoned/images/datetime.png" alt="Date &amp; time screen"><img class="fl-s" src="Assets/ozoned/images/payment.png" alt="Payment screen"><img class="fl-s" src="Assets/ozoned/images/confirm.png" alt="Confirm screen"><span class="fl-tap" id="flTap"></span></div></div>
+</div>
+</section>
+
+<section class="sec oz-problems" style="background: #EAE1D2">
+<div class="wrap">
+<p class="ch">Current problems</p>
+<h2 style="font: 300 52px/1.1 Manrope, sans-serif; letter-spacing: -.02em; color: #1A1714; margin: 0 0 20px; max-width: 860px">Where the current booking flow falls short.</h2>
+<p style="font: 400 18px/1.6 Manrope, sans-serif; color: #4A433B; margin: 0 0 48px; max-width: 680px">I went through the booking flow on the studio's website step by step and wrote down every place I got stuck or had to guess.</p>
+<div class="op">
+<img src="Assets/ozoned/images/current-services.png" alt="Current booking page, step 1: a long list of services mixing specials, membership, microneedling, model training and NAD+" loading="lazy">
+<div>
+<p class="ob-l">Problem 1</p>
+<p class="op-h">A long, mixed service menu</p>
+<p class="ob-t">Step 1 shows every service in one long list. Treatments like Microneedling and NAD+ sit next to things that aren't treatments, such as monthly specials, membership and model training. Clients have to scroll and guess where their treatment is.</p>
+</div>
+</div>
+<div class="op op-text">
+<p class="op-num">2</p>
+<div>
+<p class="ob-l">Problem 2</p>
+<p class="op-h">A disabled button with no reason</p>
+<p class="ob-t">The Continue button stays pale blue until something is selected, but nothing tells clients what's missing. They're left guessing why they can't move on.</p>
+</div>
+</div>
+<div class="op op-text">
+<p class="op-num">3</p>
+<div>
+<p class="ob-l">Problem 3</p>
+<p class="op-h">It feels generic, not premium</p>
+<p class="ob-t">Bright blue buttons and a standard platform layout make booking feel like a utility, not part of a high-end studio experience. For a premium service, the booking flow should feel as considered as the treatment itself.</p>
+</div>
+</div>
+<div class="op op-text">
+<p class="op-num">4</p>
+<div>
+<p class="ob-l">Problem 4</p>
+<p class="op-h">No clear way back</p>
+<p class="ob-t">There's no Back button. The only way to return is tapping an earlier step in the progress bar, and nothing shows that the steps are clickable.</p>
+</div>
+</div>
+<div class="op op-text">
+<p class="op-num">5</p>
+<div>
+<p class="ob-l">Problem 5</p>
+<p class="op-h">Not enough information to decide</p>
+<p class="ob-t">Services and providers are just names in a list. Clients can't see what a treatment involves, how long it takes or what others say about it, and nothing sets one provider apart from another: no photo, specialty, experience or reviews. To decide, they have to leave the flow.</p>
+</div>
 </div>
 </div>
 </section>
 
 <section class="sec" style="padding-top: 40px">
 <div class="wrap">
-<p class="ch">II · Design goals</p>
+<p class="ch">Design goals</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); border-top: 1px solid #1A1714; margin-top: 30px">
-<div style="padding: 36px 32px 8px 0"><p class="rn" style="margin: 0 0 18px">i.</p><p style="font: 400 30px/1.15 'Cormorant Garamond', serif; margin: 0 0 12px">Feel premium</p><p class="sm">Black, cream and gold, soft rounded shapes and generous spacing that echo a high-end studio.</p></div>
-<div style="padding: 36px 32px 8px; border-left: 1px solid #DDD2BF"><p class="rn" style="margin: 0 0 18px">ii.</p><p style="font: 400 30px/1.15 'Cormorant Garamond', serif; margin: 0 0 12px">Earn trust before payment</p><p class="sm">Each specialist's rating, reviews and experience, plus treatment steps and client quotes.</p></div>
-<div style="padding: 36px 0 8px 32px; border-left: 1px solid #DDD2BF"><p class="rn" style="margin: 0 0 18px">iii.</p><p style="font: 400 30px/1.15 'Cormorant Garamond', serif; margin: 0 0 12px">Keep it predictable</p><p class="sm">A five-step progress bar and one clear button per screen, so clients always know where they are.</p></div>
+<div style="padding: 36px 32px 8px 0"><p style="font: 400 30px/1.15 'Cormorant Garamond', serif; margin: 0 0 12px">Feel premium</p><p class="sm">Black, cream and gold, soft rounded shapes and generous spacing that echo a high-end studio.</p></div>
+<div style="padding: 36px 32px 8px; border-left: 1px solid #DDD2BF"><p style="font: 400 30px/1.15 'Cormorant Garamond', serif; margin: 0 0 12px">Earn trust before payment</p><p class="sm">Each specialist's rating, reviews and experience, plus treatment steps and client quotes.</p></div>
+<div style="padding: 36px 0 8px 32px; border-left: 1px solid #DDD2BF"><p style="font: 400 30px/1.15 'Cormorant Garamond', serif; margin: 0 0 12px">Keep it predictable</p><p class="sm">A five-step progress bar and one clear button per screen, so clients always know where they are.</p></div>
 </div>
 </div>
 </section>
 
 <section class="sec" style="background: #EAE1D2">
 <div class="wrap">
-<p class="ch">III · User flow</p>
-<h2 class="h2" style="max-width: 720px; margin-bottom: 64px">From browsing to <em>booked</em></h2>
+<p class="ch">User flow</p>
+<h2 class="h2" style="max-width: 720px; margin-bottom: 64px">From browsing to booked</h2>
 <div style="position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px">
 <div style="position: absolute; left: 8%; right: 8%; top: 13px; height: 1px; background: #7A6444"></div>
 <div style="text-align: center; position: relative"><div style="width: 28px; height: 28px; border-radius: 14px; background: #000; margin: 0 auto 18px"></div><p style="font: 400 24px/1.1 'Cormorant Garamond', serif; margin: 0 0 6px">Home</p><p class="sm" style="font-size: 13px">Browse treatments</p></div>
@@ -162,10 +309,10 @@ img{max-width:100%}
 </div>
 </section>
 
-<section class="sec" style="background: #000; color: #F2EBDB">
+<section class="sec oz-lux" style="color: #F2EBDB">
 <div class="wrap">
-<p class="ch" style="color: #C0A98A">IV · Visual language</p>
-<h2 class="h2" style="color: #F2EBDB; max-width: 760px; margin-bottom: 56px">Quiet luxury — a dark ground, <em>warm light</em></h2>
+<p class="ch" style="color: #C0A98A">Brand identity</p>
+<h2 class="h2" style="color: #F2EBDB; max-width: 760px; margin-bottom: 56px">A dark ground with warm light</h2>
 <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin-bottom: 64px">
 <div><div style="height: 220px; border-radius: 120px 120px 18px 18px; background: #000; box-shadow: inset 0 0 0 1px #3A352F"></div><p style="font: 400 24px/1.2 'Cormorant Garamond', serif; margin: 16px 0 2px">Black</p><p style="font: 400 12px/1.4 Manrope; color: #8C8478; margin: 0">#000000 · ground</p></div>
 <div><div style="height: 220px; border-radius: 120px 120px 18px 18px; background: #211D18"></div><p style="font: 400 24px/1.2 'Cormorant Garamond', serif; margin: 16px 0 2px">Espresso</p><p style="font: 400 12px/1.4 Manrope; color: #8C8478; margin: 0">#211D18 · cards</p></div>
@@ -174,7 +321,7 @@ img{max-width:100%}
 <div><div style="height: 220px; border-radius: 120px 120px 18px 18px; background: #F2EBDB"></div><p style="font: 400 24px/1.2 'Cormorant Garamond', serif; margin: 16px 0 2px">Cream</p><p style="font: 400 12px/1.4 Manrope; color: #8C8478; margin: 0">#F2EBDB · text, buttons</p></div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; border-top: 1px solid #2E2A25; padding-top: 48px">
-<div style="display: flex; gap: 28px; align-items: center"><p style="font: 400 120px/.8 Manrope; font-weight: 300; margin: 0; color: #F2EBDB">Aa</p><div><p style="font: 600 16px/1.3 Manrope; margin: 0 0 6px">[Typeface]</p><p style="font: 400 14px/1.6 Manrope; color: #B9B0A3; margin: 0">Light weights for big greetings and titles, regular for body text and labels.</p></div></div>
+<div style="display: flex; gap: 28px; align-items: center"><p style="font: 400 120px/.8 Manrope; font-weight: 300; margin: 0; color: #F2EBDB">Aa</p><div><p style="font: 600 16px/1.3 Manrope; margin: 0 0 6px">Manrope</p><p style="font: 400 14px/1.6 Manrope; color: #B9B0A3; margin: 0">Light weights for big greetings and titles, regular for body text and labels.</p></div></div>
 <div style="display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap">
 <span style="width: 46px; height: 66px; border-radius: 23px; background: #2C2C2C; border: 1px solid #4C4740; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font: 500 11px/1 Manrope; color: #B9B0A3">Wed<b style="font: 400 19px/1 Manrope; color: #F2EBDB">11</b></span>
@@ -189,136 +336,80 @@ img{max-width:100%}
 </div>
 </section>
 
-<section class="sec">
+<section class="sec oz-sv">
 <div class="wrap">
-<p class="ch">V · The booking flow</p>
-<h2 class="h2" style="max-width: 760px; margin-bottom: 40px">Every screen answers <em>one question</em></h2>
-<div style="display: flex; flex-wrap: wrap; gap: 48px 96px; align-items: center; padding: 48px 0; border-top: 1px solid #DDD2BF">
-<div class="dev" style="margin: 0 auto"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/home.png" alt="Home screen"></div></div>
-<div style="flex: 1 1 420px; min-width: 0"><p class="rn" style="margin: 0 0 10px">Home</p><p style="font: 400 40px/1.1 'Cormorant Garamond', serif; margin: 0 0 18px">"What can I book?"</p><p class="p" style="margin-bottom: 18px">A personal greeting, search, and line-icon categories set the tone. A soft skincare banner and the specialist row invite browsing.</p><div class="li"><span style="color: #7A6444">—</span>Custom line icons for lashes, laser, Botox and lip filler</div><div class="li"><span style="color: #7A6444">—</span>Specialists shown by face and role from the first screen</div></div>
-</div>
-<div style="display: flex; flex-wrap: wrap-reverse; gap: 48px 96px; align-items: center; padding: 48px 0; border-top: 1px solid #DDD2BF">
-<div style="flex: 1 1 420px; min-width: 0"><p class="rn" style="margin: 0 0 10px">Step 1 · Summary</p><p style="font: 400 40px/1.1 'Cormorant Garamond', serif; margin: 0 0 18px">"What will happen?"</p><p class="p" style="margin-bottom: 18px">Photo cards walk through the treatment — mask, cleansing, steam — so there are no surprises. Client quotes follow.</p><div class="li"><span style="color: #7A6444">—</span>Real imagery reduces uncertainty before booking</div><div class="li"><span style="color: #7A6444">—</span>Social proof right before choosing a specialist</div></div>
-<div class="dev" style="margin: 0 auto"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/summary.png" alt="Treatment summary screen"></div></div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 48px 96px; align-items: center; padding: 48px 0; border-top: 1px solid #DDD2BF">
-<div class="dev" style="margin: 0 auto"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/personnel.png" alt="Choose a specialist screen"></div></div>
-<div style="flex: 1 1 420px; min-width: 0"><p class="rn" style="margin: 0 0 10px">Step 2 · Personnel</p><p style="font: 400 40px/1.1 'Cormorant Garamond', serif; margin: 0 0 18px">"Who should I trust?"</p><p class="p" style="margin-bottom: 18px">Specialist cards line up the facts clients compare: price, rating, number of reviews and years of experience.</p><div class="li"><span style="color: #7A6444">—</span>Same card layout so options are easy to compare</div><div class="li"><span style="color: #7A6444">—</span>Trust chips keep numbers short and scannable</div></div>
-</div>
-<div style="display: flex; flex-wrap: wrap-reverse; gap: 48px 96px; align-items: center; padding: 48px 0; border-top: 1px solid #DDD2BF">
-<div style="flex: 1 1 420px; min-width: 0"><p class="rn" style="margin: 0 0 10px">Step 3 · Date &amp; time</p><p style="font: 400 40px/1.1 'Cormorant Garamond', serif; margin: 0 0 18px">"When can I go?"</p><p class="p" style="margin-bottom: 18px">Swipeable date pills and time chips sit under the chosen specialist's photo, with the fee shown before payment.</p><div class="li"><span style="color: #7A6444">—</span>Selected date and time in gold, the rest in muted grey</div><div class="li"><span style="color: #7A6444">—</span>Price visible before the payment step</div></div>
-<div class="dev" style="margin: 0 auto"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/datetime.png" alt="Date and time screen"></div></div>
-</div>
-</div>
-</section>
+<p class="ch">The solution</p>
+<h2 style="font: 300 52px/1.1 Manrope, sans-serif; letter-spacing: -.02em; color: #1A1714; margin: 0 0 16px; max-width: 860px">Each screen, and the problem it solves.</h2>
+<p style="font: 400 18px/1.6 Manrope, sans-serif; color: #4A433B; margin: 0 0 24px; max-width: 680px">For each screen, here is what I changed and which problem it answers.</p>
 
-<section class="sec" style="background: #000; color: #F2EBDB; text-align: center">
-<div class="wrap">
-<p class="ch" style="color: #C0A98A; justify-content: center">VI · Final design</p>
-<h2 class="h2" style="color: #F2EBDB; margin: 0 auto 20px; max-width: 820px">From picking a time to <em>you're booked</em></h2>
-<p style="font: 400 17px/1.7 Manrope; color: #B9B0A3; margin: 0 auto 80px; max-width: 620px">Picking a time, paying and confirming — with the total visible the whole way.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 64px 32px; justify-items: center">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 36px; max-width: 300px"><div class="dev"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/datetime.png" alt="Date and time screen: Emma's photo, March 2026 date row, time slots and fee breakdown">
-</div></div><div><p class="rn" style="color: #C0A98A; font-size: 32px; margin: 0 0 10px">Date &amp; time</p><p style="font: 400 15px/1.6 Manrope; color: #B9B0A3; margin: 0">The specialist's photo, a swipeable date row and time chips, with the service fee, tax and total shown before payment.</p></div></div>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 36px; max-width: 300px"><div class="dev"><div class="scr"><div class="isl"></div><div class="scale"><div class="s-Payment">
-
-<div style="width: 390px; height: 844px; background: #000; font-family: Manrope, sans-serif; color: #F2EBDB; position: relative; overflow: hidden; box-sizing: border-box; padding: 54px 20px 0">
-<div class="oz-head">
-<span class="oz-time">6:35</span>
-<svg class="oz-status" width="62" height="14" viewBox="0 0 62 14" fill="#F2EBDB" aria-hidden="true"><rect x="0" y="9" width="3" height="4" rx="1"/><rect x="5" y="6.5" width="3" height="6.5" rx="1"/><rect x="10" y="4" width="3" height="9" rx="1"/><rect x="15" y="1.5" width="3" height="11.5" rx="1"/><path d="M29 3.2a10 10 0 0 1 7 2.8l-1.4 1.5a8 8 0 0 0-11.2 0L22 6a10 10 0 0 1 7-2.8zm0 3.6a6.3 6.3 0 0 1 4.4 1.8L32 10a4.3 4.3 0 0 0-6 0l-1.4-1.4A6.3 6.3 0 0 1 29 6.8zm0 3.6a2.6 2.6 0 0 1 1.8.7L29 13l-1.8-1.9a2.6 2.6 0 0 1 1.8-.7z"/><rect x="40.5" y="1.5" width="18" height="10" rx="3" fill="none" stroke="#F2EBDB" stroke-opacity=".45"/><rect x="42" y="3" width="15" height="7" rx="1.8"/><rect x="59.6" y="4.8" width="1.6" height="3.4" rx=".8" fill-opacity=".45"/></svg>
-<a href="#" class="oz-back" aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></a>
-<ol class="oz-steps" aria-label="Booking progress">
-<li style="left: 55.7px"><span class="oz-dot">1</span><span class="oz-lbl">Summary</span></li>
-<li style="left: 125.4px"><span class="oz-dot">2</span><span class="oz-lbl">Personnel</span></li>
-<li style="left: 195px"><span class="oz-dot">3</span><span class="oz-lbl">Date &amp; time</span></li>
-<li style="left: 264.6px" aria-current="step"><span class="oz-dot on">4</span><span class="oz-lbl on">Payment</span></li>
-<li style="left: 334px"><span class="oz-dot">5</span><span class="oz-lbl">Confirm</span></li>
-</ol>
+<div class="sv-row">
+<div class="dev"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/home.png" alt="Ozone home screen: search, treatment categories, skincare banner and specialists"></div></div>
+<div class="sv-text">
+<p class="ob-l">Home</p>
+<p class="sv-solves">Solves</p>
+<div class="sv-chips"><span class="sv-chip">Problem 1 · A long, mixed service menu</span><span class="sv-chip">Problem 3 · It feels generic, not premium</span></div>
+<ul class="sv-list"><li>I grouped treatments into a few clear categories with simple line icons, instead of one long mixed list.</li><li>I added search, so clients can go straight to a treatment or a specialist.</li><li>I used a dark palette with warm cream and gold, so booking feels like part of the studio, not a separate tool.</li></ul>
 </div>
-<p style="font: 300 28px/1.1 Manrope; margin: 26px 0 14px; letter-spacing: -.01em">Payment</p>
-<div style="background: #211D18; border-radius: 20px; padding: 16px 18px">
-<div style="display: flex; gap: 12px; align-items: center">
-<img src="Assets/ozoned/images/emma.jpg" alt="Emma" style="width: 44px; height: 44px; border-radius: 22px; object-fit: cover">
-<div style="flex: 1"><p style="font: 600 15px/1.3 Manrope; margin: 0">Facial treatment</p><p style="font: 400 13px/1.3 Manrope; color: #B9B0A3; margin: 0">with Emma · Facial Specialist</p></div>
 </div>
-<div style="height: 1px; background: #3A352F; margin: 14px 0 12px"></div>
-<div style="display: flex; justify-content: space-between; font: 400 14px/1 Manrope; color: #B9B0A3; margin-bottom: 10px"><span>Sat, Mar 12</span><span>9:30 AM</span></div>
-<div style="display: flex; justify-content: space-between; font: 700 16px/1 Manrope"><span>Total <span style="font: 400 12px/1 Manrope; color: #8C8478">incl. tax</span></span><span>$122.00</span></div>
+<div class="sv-row sv-rev">
+<div class="dev"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/summary.png" alt="Ozone treatment summary screen: treatment steps, client reviews and a Continue button"></div></div>
+<div class="sv-text">
+<p class="ob-l">Step 1 · Treatment summary</p>
+<p class="sv-solves">Solves</p>
+<div class="sv-chips"><span class="sv-chip">Problem 5 · Not enough information to decide</span><span class="sv-chip">Problem 4 · No clear way back</span><span class="sv-chip">Problem 2 · A disabled button with no reason</span></div>
+<ul class="sv-list"><li>I added photo cards for each step of the treatment, so clients know what will happen before they book.</li><li>I put client reviews right below, so clients don't have to leave the flow to find them.</li><li>I added a Back button and a labeled five-step progress bar, so clients always know where they are.</li><li>I kept Continue always active. If something is missing, the app says what to do instead of just not responding.</li></ul>
 </div>
-<p style="font: 600 11px/1 Manrope; letter-spacing: .12em; text-transform: uppercase; color: #8C8478; margin: 20px 0 10px">Payment method</p>
-<div style="display: flex; flex-direction: column; gap: 8px">
-<label class="opt" style="border-color: #C0A98A"><span class="rd" style="border: 6px solid #C0A98A"></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2.5"/><path d="M11 18h2"/></svg>Apple Pay</label>
-<label class="opt"><span class="rd"></span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg>Visa •••• 4242</label>
-<a href="#" class="opt" style="border-style: dashed; color: #C0A98A; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add a new card</a>
 </div>
-<div style="display: flex; gap: 8px; margin-top: 12px">
-<label style="flex: 1"><span style="position: absolute; left: -9999px">Promo code</span><input placeholder="Promo code" style="width: 100%; height: 46px; box-sizing: border-box; border-radius: 14px; border: 1px solid #3A352F; background: #0E0C0A; color: #F2EBDB; font: 400 14px/1 Manrope; padding: 0 16px"></label>
-<button style="height: 46px; padding: 0 18px; border-radius: 14px; border: 1px solid #4C4740; background: #211D18; color: #F2EBDB; font: 600 14px/1 Manrope">Apply</button>
+<div class="sv-row">
+<div class="dev"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/personnel.png" alt="Ozone choose your specialist screen: cards with photo, price, rating, reviews and years of experience"></div></div>
+<div class="sv-text">
+<p class="ob-l">Step 2 · Choose a specialist</p>
+<p class="sv-solves">Solves</p>
+<div class="sv-chips"><span class="sv-chip">Problem 5 · Not enough information to decide</span><span class="sv-chip">Problem 4 · No clear way back</span></div>
+<ul class="sv-list"><li>I gave each specialist card a photo, the treatment price, rating, number of reviews and years of experience.</li><li>I used the same layout for every card, so clients can compare them at a glance.</li><li>Completed steps are checked off, and the Back button returns to the summary.</li></ul>
 </div>
-<a href="#" style="margin-top: 14px; height: 56px; border-radius: 28px; background: #F2EBDB; color: #1A1714; display: flex; align-items: center; justify-content: center; gap: 10px; font: 600 18px/1 Manrope; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Pay $122.00</a>
-<nav style="position: absolute; left: 38px; right: 38px; bottom: 18px; height: 64px; border-radius: 32px; background: #4C4740; display: flex; align-items: center; justify-content: space-around">
-<a href="#" class="ni" aria-label="Home"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg></a>
-<a href="#" class="ni" aria-label="Bookings" style="background: #F2EBDB; color: #1A1714"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></a>
-<a href="#" class="ni" aria-label="Shop"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14v12H5zM9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
-<a href="#" class="ni" aria-label="Offers"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 2.5" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 15l6-6" stroke-dasharray="none"/></svg></a>
-</nav>
 </div>
-</div></div></div></div><div><p class="rn" style="color: #C0A98A; font-size: 32px; margin: 0 0 10px">Payment</p><p style="font: 400 15px/1.6 Manrope; color: #B9B0A3; margin: 0">A booking summary, saved payment methods and a button that states the exact amount.</p></div></div>
-<div style="display: flex; flex-direction: column; align-items: center; gap: 36px; max-width: 300px"><div class="dev"><div class="scr"><div class="isl"></div><div class="scale"><div class="s-Confirm">
-
-<div style="width: 390px; height: 844px; background: #000; font-family: Manrope, sans-serif; color: #F2EBDB; position: relative; overflow: hidden; box-sizing: border-box; padding: 54px 20px 0">
-<div class="oz-head">
-<span class="oz-time">6:35</span>
-<svg class="oz-status" width="62" height="14" viewBox="0 0 62 14" fill="#F2EBDB" aria-hidden="true"><rect x="0" y="9" width="3" height="4" rx="1"/><rect x="5" y="6.5" width="3" height="6.5" rx="1"/><rect x="10" y="4" width="3" height="9" rx="1"/><rect x="15" y="1.5" width="3" height="11.5" rx="1"/><path d="M29 3.2a10 10 0 0 1 7 2.8l-1.4 1.5a8 8 0 0 0-11.2 0L22 6a10 10 0 0 1 7-2.8zm0 3.6a6.3 6.3 0 0 1 4.4 1.8L32 10a4.3 4.3 0 0 0-6 0l-1.4-1.4A6.3 6.3 0 0 1 29 6.8zm0 3.6a2.6 2.6 0 0 1 1.8.7L29 13l-1.8-1.9a2.6 2.6 0 0 1 1.8-.7z"/><rect x="40.5" y="1.5" width="18" height="10" rx="3" fill="none" stroke="#F2EBDB" stroke-opacity=".45"/><rect x="42" y="3" width="15" height="7" rx="1.8"/><rect x="59.6" y="4.8" width="1.6" height="3.4" rx=".8" fill-opacity=".45"/></svg>
-<a href="#" class="oz-back" aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></a>
-<ol class="oz-steps" aria-label="Booking progress">
-<li style="left: 55.7px"><span class="oz-dot">1</span><span class="oz-lbl">Summary</span></li>
-<li style="left: 125.4px"><span class="oz-dot">2</span><span class="oz-lbl">Personnel</span></li>
-<li style="left: 195px"><span class="oz-dot">3</span><span class="oz-lbl">Date &amp; time</span></li>
-<li style="left: 264.6px"><span class="oz-dot">4</span><span class="oz-lbl">Payment</span></li>
-<li style="left: 334px" aria-current="step"><span class="oz-dot on">5</span><span class="oz-lbl on">Confirm</span></li>
-</ol>
+<div class="sv-row sv-rev">
+<div class="dev"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/datetime.png" alt="Ozone date and time screen: chosen specialist with a Change button, date row, time slots and fee breakdown"></div></div>
+<div class="sv-text">
+<p class="ob-l">Step 3 · Date &amp; time</p>
+<p class="sv-solves">Solves</p>
+<div class="sv-chips"><span class="sv-chip">Problem 4 · No clear way back</span><span class="sv-chip">Problem 2 · A disabled button with no reason</span></div>
+<ul class="sv-list"><li>I kept the chosen specialist at the top with a Change button, so clients can switch without starting over.</li><li>Swipeable dates and time chips, with the selected option highlighted in gold.</li><li>I show the service fee, tax and total here, before the payment screen, so the price is never a surprise.</li></ul>
 </div>
-<div style="display: flex; flex-direction: column; align-items: center; margin-top: 36px">
-<div style="width: 84px; height: 84px; border-radius: 42px; background: #C0A98A; color: #1A1714; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 10px rgba(192,169,138,.15)"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Confirmed"><path d="m5 12 5 5 9-10"/></svg></div>
-<p style="font: 300 30px/1.1 Manrope; margin: 24px 0 8px; letter-spacing: -.01em">You're booked!</p>
-<p style="font: 400 14px/1.4 Manrope; color: #B9B0A3; margin: 0">We've sent the details to your email.</p>
 </div>
-<div style="margin-top: 22px; background: #211D18; border-radius: 20px; padding: 16px 18px">
-<div style="display: flex; gap: 12px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid #3A352F; margin-bottom: 4px">
-<img src="Assets/ozoned/images/emma.jpg" alt="Emma" style="width: 44px; height: 44px; border-radius: 22px; object-fit: cover">
-<div><p style="font: 600 15px/1.3 Manrope; margin: 0">Facial treatment</p><p style="font: 400 13px/1.3 Manrope; color: #B9B0A3; margin: 0">with Emma</p></div>
+<div class="sv-row">
+<div class="dev"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/payment.png" alt="Ozone payment screen: booking summary with total, Apple Pay, saved Visa card, promo code and Payment button"></div></div>
+<div class="sv-text">
+<p class="ob-l">Step 4 · Payment</p>
+<p class="sv-solves">Solves</p>
+<div class="sv-chips"><span class="sv-chip">Problem 3 · It feels generic, not premium</span><span class="sv-chip">Problem 4 · No clear way back</span></div>
+<ul class="sv-list"><li>I kept a summary of the treatment, specialist, date, time and total at the top while clients pay.</li><li>I made Apple Pay the default, with a saved card and an option to add a new one.</li><li>Payment stays inside the app, in the same look, instead of jumping to a third-party page.</li><li>The Back button and progress bar make it easy to return and change something.</li></ul>
 </div>
-<div class="rw"><span>Date</span><span>Sat, Mar 12, 2026</span></div>
-<div class="rw"><span>Time</span><span>9:30 AM</span></div>
-<div class="rw"><span>Location</span><span>Ozone Studio</span></div>
-<div class="rw"><span>Paid</span><span>$122.00 · Apple Pay</span></div>
 </div>
-<a href="#" style="margin-top: 18px; height: 54px; border-radius: 27px; background: #F2EBDB; color: #1A1714; display: flex; align-items: center; justify-content: center; gap: 10px; font: 600 17px/1 Manrope; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M12 13v4M10 15h4"/></svg>Add to calendar</a>
-<a href="#" style="margin-top: 10px; height: 50px; border-radius: 25px; border: 1.5px solid #4C4740; box-sizing: border-box; color: #F2EBDB; display: flex; align-items: center; justify-content: center; font: 600 15px/1 Manrope; text-decoration: none">View my bookings</a>
-<nav style="position: absolute; left: 38px; right: 38px; bottom: 18px; height: 64px; border-radius: 32px; background: #4C4740; display: flex; align-items: center; justify-content: space-around">
-<a href="#" class="ni" aria-label="Home"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg></a>
-<a href="#" class="ni" aria-label="Bookings" style="background: #F2EBDB; color: #1A1714"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></a>
-<a href="#" class="ni" aria-label="Shop"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14v12H5zM9 8V6a3 3 0 0 1 6 0v2"/></svg></a>
-<a href="#" class="ni" aria-label="Offers"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 2.5" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 15l6-6" stroke-dasharray="none"/></svg></a>
-</nav>
+<div class="sv-row sv-rev">
+<div class="dev"><div class="scr"><div class="isl"></div><img class="full" src="Assets/ozoned/images/confirm.png" alt="Ozone confirmation screen: You are booked, appointment details, Add to calendar and View my booking"></div></div>
+<div class="sv-text">
+<p class="ob-l">Step 5 · Confirmation</p>
+<p class="sv-solves">Solves</p>
+<div class="sv-chips"><span class="sv-chip">Problem 3 · It feels generic, not premium</span></div>
+<ul class="sv-list"><li>A calm "You're booked" moment in the same look as the rest of the app, instead of a generic third-party page.</li><li>Every detail in one card: treatment, specialist, date, time, location and amount paid.</li><li>I added one-tap buttons to save the appointment to the calendar or view the booking.</li></ul>
 </div>
-</div></div></div></div><div><p class="rn" style="color: #C0A98A; font-size: 32px; margin: 0 0 10px">Confirm</p><p style="font: 400 15px/1.6 Manrope; color: #B9B0A3; margin: 0">Every detail in one card, with shortcuts to add it to the calendar or view bookings.</p></div></div>
 </div>
 </div>
 </section>
 
 <section class="sec">
 <div class="wrap">
-<p class="ch">VII · Reflection</p>
-<p style="font: 300 italic 46px/1.25 'Cormorant Garamond', serif; color: #1A1714; margin: 0 0 64px; max-width: 980px">"Trust is built screen by screen — and in a payment flow, polish is part of the design."</p>
+<p class="ch">Reflection</p>
+<p style="font: 300 italic 46px/1.25 'Cormorant Garamond', serif; color: #1A1714; margin: 0 0 64px; max-width: 980px">"Trust is built screen by screen. In a payment flow, polish is part of the design."</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px 80px">
 <div><p style="font: 400 30px/1.15 'Cormorant Garamond', serif; margin: 0 0 16px">What I learned</p><p class="p">Ratings, experience and treatment steps do the persuading long before the payment button appears.</p></div>
 <div><p style="font: 400 30px/1.15 'Cormorant Garamond', serif; margin: 0 0 6px">Next steps</p>
-<div class="li"><span style="color: #7A6444">i.</span>Test the flow with real clients and see where they drop off.</div>
-<div class="li"><span style="color: #7A6444">ii.</span>Design rescheduling and cancellation from the Bookings tab.</div>
-<div class="li"><span style="color: #7A6444">iii.</span>Add specialist profiles with before-and-after galleries.</div>
-<div class="li" style="border-bottom: 1px solid #DDD2BF"><span style="color: #7A6444">iv.</span>Check contrast and text sizes on the dark theme.</div>
+<div class="li"><span style="color: #7A6444">–</span>Test the flow with real clients and see where they drop off.</div>
+<div class="li"><span style="color: #7A6444">–</span>Design rescheduling and cancellation from the Bookings tab.</div>
+<div class="li"><span style="color: #7A6444">–</span>Add specialist profiles with before-and-after galleries.</div>
+<div class="li" style="border-bottom: 1px solid #DDD2BF"><span style="color: #7A6444">–</span>Check contrast and text sizes on the dark theme.</div>
 </div>
 </div>
 </div>
@@ -330,7 +421,38 @@ img{max-width:100%}
 
 </main>
 
-<footer style="background: #000; color: #8C8478; padding: 56px 24px; text-align: center"><p style="font: 300 48px/1 'Cormorant Garamond', serif; color: #F2EBDB; margin: 0 0 14px">Ozone</p><p style="font: 400 14px/1.5 Manrope; margin: 0">Concept project · Yeganeh Ghasemi · Yeganehghasemi981@gmail.com</p></footer>
+<footer class="oz-lux" style="color: #A89C8C; padding: 56px 24px; text-align: center"><p style="font: 300 48px/1 'Cormorant Garamond', serif; color: #F2EBDB; margin: 0 0 14px">Ozone</p><p style="font: 400 14px/1.5 Manrope; margin: 0">Concept project · Ozone and its brief are fictional · Yeganeh Ghasemi · Yeganehghasemi981@gmail.com</p></footer>
 
+<script>
+(function(){
+  var scr=document.getElementById('flScr'); if(!scr) return;
+  var imgs=scr.querySelectorAll('.fl-s'), lis=document.querySelectorAll('#flSteps li'), tap=document.getElementById('flTap'), btn=document.getElementById('flBtn');
+  // taps per screen, as % of the screen (x, y); last one moves to the next screen
+  var taps=[[[18.8,35.8]],[[50,84.3]],[[50,70.5],[50,84.7]],[[14.8,58.4],[50,84.5]],[[13,53.5],[50,84.6]],[]];
+  var cur=0, timers=[], paused=false;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function clear(){timers.forEach(clearTimeout);timers=[];}
+  function later(fn,ms){timers.push(setTimeout(fn,ms));}
+  function show(n){
+    imgs.forEach(function(im,i){im.classList.remove('on','out'); if(i===cur&&i!==n) im.classList.add('out');});
+    imgs[n].classList.add('on'); lis.forEach(function(li,i){li.classList.toggle('on',i===n);}); cur=n;
+  }
+  function press(x,y){tap.style.left=x+'%';tap.style.top=y+'%';tap.classList.remove('press');void tap.offsetWidth;tap.classList.add('press');}
+  function run(){
+    var t=taps[cur], d=1600;
+    t.forEach(function(p){later(function(){press(p[0],p[1]);},d); d+=1000;});
+    later(function(){show((cur+1)%imgs.length); if(!paused) run();}, cur===imgs.length-1?3200:d+300);
+  }
+  btn.addEventListener('click',function(){
+    paused=!paused; btn.textContent=paused?'Play':'Pause'; btn.setAttribute('aria-pressed',paused);
+    clear(); if(!paused) run();
+  });
+  if(reduce){paused=true;btn.textContent='Play';return;}
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(e){
+    if(e[0].isIntersecting&&!paused){clear();run();} else clear();
+  },{threshold:.3}):null;
+  if(io) io.observe(scr); else run();
+})();
+</script>
 </body>
 </html>

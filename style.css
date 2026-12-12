@@ -1382,3 +1382,39 @@ img {
     }
 
 }
+
+
+/* ========================================
+   OZONE PROJECT CARD COVER
+======================================== */
+
+.oz-cover {
+    background:
+        radial-gradient(ellipse 60% 70% at 50% 20%, #FBF3E6 0%, rgba(251, 243, 230, 0) 70%),
+        linear-gradient(160deg, #EFE4D3 0%, #E6D7C1 55%, #D9C6AB 100%);
+}
+
+.oz-cover-phone {
+    flex: none;
+    width: 34%;
+    aspect-ratio: 390 / 844;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: #000;
+    box-shadow:
+        0 0 0 5px #1A1714,
+        0 18px 36px rgba(74, 52, 28, 0.35);
+}
+
+.oz-cover-phone:nth-child(2) {
+    margin-top: 9%;
+}
+
+.project-card .project-image .oz-cover-phone img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: initial;
+    display: block;
+    transform: none;
+}
