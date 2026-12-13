@@ -1504,3 +1504,95 @@ img {
         animation: none;
     }
 }
+
+
+/* ========================================
+   TOOLS ROLLER (home page, before About me)
+======================================== */
+
+.tools-section {
+    overflow: hidden;
+    padding: 34px 0;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    /* fade the row in and out at both edges */
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.tools-track {
+    display: flex;
+    width: max-content;
+    animation: tools-roll 40s linear infinite;
+}
+
+.tools-section:hover .tools-track {
+    animation-play-state: paused;
+}
+
+.tools-list {
+    display: flex;
+    gap: 18px;
+    padding-right: 18px;
+    list-style: none;
+}
+
+.tool-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 22px 10px 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background-color: var(--cream-white);
+    white-space: nowrap;
+}
+
+.tool-item img {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.tool-item span {
+    font-size: 15px;
+    color: var(--burgundy);
+}
+
+@keyframes tools-roll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+@media (max-width: 600px) {
+    .tools-section {
+        padding: 24px 0;
+    }
+
+    .tool-item img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .tool-item span {
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tools-track {
+        animation: none;
+        width: auto;
+    }
+
+    .tools-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 24px;
+    }
+
+    .tools-list[aria-hidden="true"] {
+        display: none;
+    }
+}
