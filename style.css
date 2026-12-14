@@ -220,7 +220,7 @@ img {
 
 .hero-eyebrow,
 .section-label {
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -279,7 +279,7 @@ img {
 
     border-top: 1px solid var(--border-color);
 
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 1.5px;
 }
 
@@ -383,7 +383,7 @@ img {
 }
 
 .skill-number {
-    font-size: 11px;
+    font-size: 12px;
     color: var(--text-muted);
 }
 
@@ -494,7 +494,7 @@ img {
 }
 
 .filter-btn {
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 1px;
     cursor: pointer;
@@ -545,7 +545,7 @@ img {
 }
 
 .project-info .section-label {
-    font-size: 10px;
+    font-size: 12px;
     margin-bottom: 15px;
 }
 
@@ -578,7 +578,7 @@ img {
 
     padding: 7px 13px;
 
-    font-size: 10px;
+    font-size: 12px;
     color: var(--burgundy);
 }
 
@@ -629,7 +629,7 @@ img {
 
 .contact-item .section-label {
     margin-bottom: 18px;
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .contact-item a,
@@ -679,7 +679,7 @@ img {
     }
 
     .nav-links a {
-        font-size: 11px;
+        font-size: 12px;
         padding: 10px 14px;
     }
 
@@ -693,7 +693,7 @@ img {
     }
 
     .hero-bottom {
-        font-size: 8px;
+        font-size: 12px;
         letter-spacing: 1px;
     }
 
@@ -736,7 +736,7 @@ img {
     }
 
     .filter-btn {
-        font-size: 10px;
+        font-size: 12px;
         letter-spacing: 1px;
     }
 
@@ -945,7 +945,7 @@ img {
 
 .cs-meta dt {
     margin-bottom: 8px;
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -1061,7 +1061,7 @@ img {
 
 .cs-source {
     margin-top: 14px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -1169,7 +1169,7 @@ img {
 
 .cs-need-label {
     margin-bottom: 14px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -1238,7 +1238,7 @@ img {
 .cs-table thead th {
     background-color: var(--burgundy);
     color: var(--ivory);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -1446,7 +1446,7 @@ img {
 
 .oz-cover-eyebrow {
     margin: 0 0 4cqw;
-    font: 500 2.1cqw/1 Futura, "Futura PT", Jost, "Century Gothic", sans-serif;
+    font: 500 max(12px,2.1cqw)/1 Futura, "Futura PT", Jost, "Century Gothic", sans-serif;
     letter-spacing: 0.06em;
     color: #8A6C48;
 }
@@ -1461,7 +1461,7 @@ img {
 .oz-cover-sub {
     margin: 3cqw 0 0;
     max-width: 30cqw;
-    font: 300 3.4cqw/1.35 'Cormorant Garamond', serif;
+    font: 300 max(12px,3.4cqw)/1.35 'Cormorant Garamond', serif;
     color: #5A4A3A;
 }
 
