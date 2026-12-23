@@ -1597,3 +1597,71 @@ img {
         display: none;
     }
 }
+
+
+/* ========================================
+   SELECTED WORK (HOME PAGE)
+   Reuses the project cards from projects.html
+======================================== */
+
+/* The section keeps the .projects-section class but is a normal block;
+   the cards sit in their own grid below the heading */
+.projects-section.selected-work {
+    display: block;
+    padding: 130px 10% 30px;
+}
+
+.selected-work-header {
+    margin-bottom: 55px;
+}
+
+.selected-work-header .section-label {
+    margin-bottom: 25px;
+}
+
+.selected-work-header h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(50px, 7vw, 90px);
+    font-weight: 400;
+}
+
+.selected-work-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 65px 35px;
+}
+
+/* Card titles are h3 here (under the section h2), styled like the projects page */
+.selected-work .project-info h3 {
+    font-family: var(--heading-font);
+    font-size: clamp(25px, 3vw, 38px);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+/* Keyboard focus shows the same zoom as hover */
+.selected-work .project-link:focus-visible .project-cover,
+.selected-work .project-link:focus-visible .oz-cover {
+    transform: scale(1.04);
+}
+
+.selected-work-footer {
+    margin-top: 55px;
+}
+
+@media (max-width: 600px) {
+
+    .projects-section.selected-work {
+        padding: 85px 7% 20px;
+    }
+
+    .selected-work-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .selected-work .project-info h3 {
+        font-size: 29px;
+    }
+
+}
