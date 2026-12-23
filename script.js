@@ -54,11 +54,15 @@ const contactPage = document.querySelector(".contact-section");
 
 let pageTitle = "";
 
-if (projectsPage) {
+/* The home page now contains the contact section too;
+   the title transition is only for standalone pages */
+const isHomePage = document.querySelector(".hero-section");
+
+if (projectsPage && !isHomePage) {
     pageTitle = "Projects";
 }
 
-if (contactPage) {
+if (contactPage && !isHomePage) {
     pageTitle = "Contact";
 }
 
@@ -246,5 +250,112 @@ if (coverPhones.length && "ResizeObserver" in window) {
     });
 
     coverPhones.forEach(phone => phoneObserver.observe(phone));
+
+}
+
+
+/* ========================================
+   6. STICKY HEADER HEIGHT
+   Keeps --header-h equal to the header's height so
+   section titles are never hidden under it after a jump
+======================================== */
+
+const siteHeader = document.querySelector(".site-header");
+
+function updateHeaderHeight() {
+
+    if (!siteHeader) return;
+
+    document.documentElement.style.setProperty(
+        "--header-h",
+        siteHeader.offsetHeight + "px"
+    );
+
+}
+
+updateHeaderHeight();
+window.addEventListener("resize", updateHeaderHeight);
+
+/* Arriving with a link like index.html#about: the browser jumps before
+   fonts and images finish loading, so line the section up again once
+   the page has loaded */
+window.addEventListener("load", () => {
+
+    updateHeaderHeight();
+
+    if (!window.location.hash) return;
+
+    let target = null;
+
+    try {
+        target = document.querySelector(window.location.hash);
+    } catch (error) {
+        target = null;
+    }
+
+    if (target) {
+        target.scrollIntoView({ behavior: "instant", block: "start" });
+    }
+
+});
+
+
+/* ========================================
+   7. ACTIVE NAV LINK WHILE SCROLLING (HOME PAGE)
+   Hero and Career have no link, so nothing is active there.
+   Contact is active once the bottom of the page is reached.
+======================================== */
+
+const sectionLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+
+const trackedSections = ["home", "projects", "about", "expertise", "career", "contact"]
+    .map(id => document.getElementById(id))
+    .filter(Boolean);
+
+function updateActiveLink() {
+
+    const headerHeight = siteHeader ? siteHeader.offsetHeight : 0;
+
+    /* A section counts as "in view" once its top passes this line */
+    const line = headerHeight + window.innerHeight * 0.3;
+
+    let current = null;
+
+    trackedSections.forEach(section => {
+
+        if (section.getBoundingClientRect().top <= line) {
+            current = section.id;
+        }
+
+    });
+
+    const atBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 2;
+
+    if (atBottom) {
+        current = "contact";
+    }
+
+    sectionLinks.forEach(link => {
+
+        if (link.getAttribute("href") === "#" + current) {
+            link.setAttribute("aria-current", "page");
+        } else {
+            link.removeAttribute("aria-current");
+        }
+
+    });
+
+}
+
+if (sectionLinks.length && trackedSections.length) {
+
+    window.addEventListener("scroll", updateActiveLink, { passive: true });
+
+    window.addEventListener("resize", updateActiveLink);
+    window.addEventListener("load", updateActiveLink);
+
+    updateActiveLink();
 
 }
