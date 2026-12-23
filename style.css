@@ -301,7 +301,7 @@ img {
     width: 100%;
     max-width: 470px;
     overflow: hidden;
-    border-radius: 5px;
+    border-radius: 30px;
 }
 
 .about-image img {
