@@ -627,7 +627,8 @@ main section[id] {
 
 .contact-details {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    /* Columns drop from 3 to 2 to 1 so the 15px contact buttons never wrap */
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
     gap: 40px;
 
     margin-top: 110px;
@@ -639,6 +640,10 @@ main section[id] {
 .contact-item .section-label {
     margin-bottom: 18px;
     font-size: 15px;
+}
+
+.contact-item a {
+    white-space: nowrap;
 }
 
 .contact-item a,
@@ -667,7 +672,7 @@ main section[id] {
     }
 
     .contact-details {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
     }
 
 }
