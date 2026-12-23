@@ -6,7 +6,7 @@
 
 :root {
     --burgundy: #430110;
-    --ivory: #EEE2D4;
+    --ivory: #EEE4DA;
     --burgundy-light: #6A2535;
     --cream-white: #F7EEE6;
     --text-muted: #806C68;
@@ -1160,11 +1160,11 @@ img {
 }
 
 .cs-insight em {
-    border-bottom: 1px solid rgba(238, 226, 212, 0.4);
+    border-bottom: 1px solid rgba(238, 228, 218, 0.4);
 }
 
 .cs-need {
-    border: 1px solid rgba(238, 226, 212, 0.25);
+    border: 1px solid rgba(238, 228, 218, 0.25);
     border-radius: 5px;
     padding: 26px;
 }
