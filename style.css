@@ -229,7 +229,7 @@ main section[id] {
 
 .hero-eyebrow,
 .section-label {
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -265,7 +265,7 @@ main section[id] {
 
 .hero-link {
     margin-top: 35px;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 600;
 }
 
@@ -287,7 +287,7 @@ main section[id] {
     margin-top: 100px;
     padding-top: 20px;
 
-    font-size: 12px;
+    font-size: 15px;
     letter-spacing: 1.5px;
 }
 
@@ -392,7 +392,7 @@ main section[id] {
 }
 
 .skill-number {
-    font-size: 12px;
+    font-size: 15px;
     color: var(--text-muted);
 }
 
@@ -448,7 +448,7 @@ main section[id] {
 }
 
 .career-number {
-    font-size: 12px;
+    font-size: 15px;
     color: var(--text-muted);
 }
 
@@ -466,7 +466,7 @@ main section[id] {
 
 .career-company p {
     margin-top: 10px;
-    font-size: 12px;
+    font-size: 15px;
     color: var(--text-muted);
 }
 
@@ -477,13 +477,13 @@ main section[id] {
 }
 
 .career-role h4 {
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 600;
 }
 
 .career-role p {
     margin-top: 7px;
-    font-size: 12px;
+    font-size: 15px;
     color: var(--text-muted);
 }
 
@@ -503,7 +503,7 @@ main section[id] {
 }
 
 .filter-btn {
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 1px;
     cursor: pointer;
@@ -554,7 +554,7 @@ main section[id] {
 }
 
 .project-info .section-label {
-    font-size: 12px;
+    font-size: 15px;
     margin-bottom: 15px;
 }
 
@@ -568,7 +568,7 @@ main section[id] {
 .project-info > p:not(.section-label) {
     margin-top: 15px;
 
-    font-size: 13px;
+    font-size: 15px;
     line-height: 1.8;
     color: var(--text-muted);
     max-width: 450px;
@@ -587,7 +587,7 @@ main section[id] {
 
     padding: 7px 13px;
 
-    font-size: 12px;
+    font-size: 15px;
     color: var(--burgundy);
 }
 
@@ -638,12 +638,12 @@ main section[id] {
 
 .contact-item .section-label {
     margin-bottom: 18px;
-    font-size: 12px;
+    font-size: 15px;
 }
 
 .contact-item a,
 .contact-item > p:last-child {
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.8;
 }
 
@@ -689,12 +689,12 @@ main section[id] {
 
     .nav-links {
         grid-auto-columns: auto;
-        gap: 6px;
+        gap: 4px;
     }
 
     .nav-links a {
-        font-size: 13px;
-        padding: 8px 11px;
+        font-size: 15px;
+        padding: 8px 8px;
         white-space: nowrap;
     }
 
@@ -708,7 +708,7 @@ main section[id] {
     }
 
     .hero-bottom {
-        font-size: 12px;
+        font-size: 15px;
         letter-spacing: 1px;
     }
 
@@ -751,7 +751,7 @@ main section[id] {
     }
 
     .filter-btn {
-        font-size: 12px;
+        font-size: 15px;
         letter-spacing: 1px;
     }
 
@@ -893,7 +893,7 @@ main section[id] {
 }
 
 .cs-sm {
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.7;
     color: var(--burgundy-light);
 }
@@ -923,7 +923,7 @@ main section[id] {
     margin-bottom: 45px;
     padding-bottom: 3px;
     border-bottom: 1px solid var(--border-color);
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 500;
     transition: border-color 0.3s ease;
 }
@@ -960,7 +960,7 @@ main section[id] {
 
 .cs-meta dt {
     margin-bottom: 8px;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -1076,7 +1076,7 @@ main section[id] {
 
 .cs-source {
     margin-top: 14px;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -1092,7 +1092,7 @@ main section[id] {
     border-radius: 50%;
     background-color: var(--burgundy);
     color: var(--ivory);
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 600;
     display: flex;
     align-items: center;
@@ -1184,7 +1184,7 @@ main section[id] {
 
 .cs-need-label {
     margin-bottom: 14px;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -1199,7 +1199,7 @@ main section[id] {
 }
 
 .cs-need p:last-child {
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.6;
     opacity: 0.85;
 }
@@ -1239,7 +1239,7 @@ main section[id] {
     width: 100%;
     min-width: 640px;
     border-collapse: collapse;
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.6;
     text-align: left;
     color: var(--burgundy-light);
@@ -1253,7 +1253,7 @@ main section[id] {
 .cs-table thead th {
     background-color: var(--burgundy);
     color: var(--ivory);
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -1281,7 +1281,7 @@ main section[id] {
 }
 
 .cs-disclaimer {
-    font-size: 12px;
+    font-size: 15px;
     color: var(--text-muted);
 }
 
@@ -1461,7 +1461,7 @@ main section[id] {
 
 .oz-cover-eyebrow {
     margin: 0 0 4cqw;
-    font: 500 max(12px,2.1cqw)/1 Futura, "Futura PT", Jost, "Century Gothic", sans-serif;
+    font: 500 max(15px,2.1cqw)/1 Futura, "Futura PT", Jost, "Century Gothic", sans-serif;
     letter-spacing: 0.06em;
     color: #8A6C48;
 }
@@ -1476,7 +1476,7 @@ main section[id] {
 .oz-cover-sub {
     margin: 3cqw 0 0;
     max-width: 30cqw;
-    font: 300 max(12px,3.4cqw)/1.35 'Cormorant Garamond', serif;
+    font: 300 max(15px,3.4cqw)/1.35 'Cormorant Garamond', serif;
     color: #5A4A3A;
 }
 
@@ -1591,7 +1591,7 @@ main section[id] {
     }
 
     .tool-item span {
-        font-size: 13px;
+        font-size: 15px;
     }
 }
 
