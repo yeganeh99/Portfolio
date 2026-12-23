@@ -192,7 +192,7 @@ img {
 
 .nav-links a {
     width: 100%;
-    font-size: 13px;
+    font-size: 20px;
     font-weight: 500;
 }
 
@@ -675,12 +675,12 @@ img {
     }
 
     .nav-links {
-        gap: 17px;
+        gap: 8px;
     }
 
     .nav-links a {
-        font-size: 12px;
-        padding: 10px 14px;
+        font-size: 15px;
+        padding: 8px 10px;
     }
 
     .hero-section {
