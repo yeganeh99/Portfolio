@@ -347,6 +347,66 @@ function updateActiveLink() {
 
     });
 
+    moveNavThumb();
+
+}
+
+
+/* ========================================
+   8. NAV SWITCH THUMB
+   A burgundy thumb slides behind the active link,
+   and fades out when no section link is active
+======================================== */
+
+const navList = document.querySelector(".nav-links");
+
+let navThumb = null;
+
+if (navList) {
+
+    navThumb = document.createElement("li");
+    navThumb.className = "nav-thumb";
+    navThumb.setAttribute("aria-hidden", "true");
+
+    navList.appendChild(navThumb);
+    navList.classList.add("has-thumb");
+
+}
+
+function moveNavThumb() {
+
+    if (!navThumb) return;
+
+    const active = navList.querySelector('a[aria-current="page"]');
+
+    if (!active) {
+        navThumb.classList.remove("is-visible");
+        return;
+    }
+
+    const wasHidden = !navThumb.classList.contains("is-visible");
+
+    /* When the thumb appears, place it without sliding in from the side */
+    if (wasHidden) {
+        navThumb.classList.add("no-slide");
+    }
+
+    navThumb.style.width = active.offsetWidth + "px";
+    navThumb.style.transform = "translateX(" + active.offsetLeft + "px)";
+
+    if (wasHidden) {
+        void navThumb.offsetWidth;
+        navThumb.classList.remove("no-slide");
+        navThumb.classList.add("is-visible");
+    }
+
+}
+
+window.addEventListener("resize", moveNavThumb);
+window.addEventListener("load", moveNavThumb);
+
+if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(moveNavThumb);
 }
 
 if (sectionLinks.length && trackedSections.length) {
