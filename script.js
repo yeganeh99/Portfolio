@@ -56,7 +56,7 @@ let pageTitle = "";
 
 /* The home page now contains the contact section too;
    the title transition is only for standalone pages */
-const isHomePage = document.querySelector(".hero-section");
+const isHomePage = document.querySelector(".about-section");
 
 if (projectsPage && !isHomePage) {
     pageTitle = "Projects";
@@ -293,22 +293,50 @@ window.addEventListener("load", () => {
         target = null;
     }
 
-    if (target) {
-        target.scrollIntoView({ behavior: "instant", block: "start" });
-    }
+    if (!target) return;
+
+    /* The browser's own smooth jump to the anchor may still be running
+       toward an outdated position, so turn smooth scrolling off briefly
+       and line the section up again a few times, unless the visitor
+       has started scrolling */
+    const root = document.documentElement;
+    let visitorScrolled = false;
+
+    const stopAligning = () => { visitorScrolled = true; };
+
+    ["wheel", "touchstart", "keydown", "mousedown"].forEach(type => {
+        window.addEventListener(type, stopAligning, { once: true, passive: true });
+    });
+
+    root.style.scrollBehavior = "auto";
+
+    const align = () => {
+        if (!visitorScrolled) {
+            target.scrollIntoView({ block: "start" });
+        }
+    };
+
+    align();
+    setTimeout(align, 150);
+    setTimeout(align, 500);
+
+    setTimeout(() => {
+        align();
+        root.style.scrollBehavior = "";
+    }, 1000);
 
 });
 
 
 /* ========================================
    7. ACTIVE NAV LINK WHILE SCROLLING (HOME PAGE)
-   Hero and Career have no link, so nothing is active there.
+   Career has no link, so nothing is active there.
    Contact is active once the bottom of the page is reached.
 ======================================== */
 
 const sectionLinks = document.querySelectorAll('.nav-links a[href^="#"]');
 
-const trackedSections = ["home", "projects", "about", "expertise", "career", "contact"]
+const trackedSections = ["about", "projects", "expertise", "career", "contact"]
     .map(id => document.getElementById(id))
     .filter(Boolean);
 
@@ -354,7 +382,7 @@ function updateActiveLink() {
 
 /* ========================================
    8. NAV SWITCH THUMB
-   A burgundy thumb slides behind the active link,
+   A navy thumb slides behind the active link,
    and fades out when no section link is active
 ======================================== */
 

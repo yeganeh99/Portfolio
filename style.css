@@ -5,12 +5,12 @@
 ======================================== */
 
 :root {
-    --burgundy: #430110;
-    --ivory: #EEE4DA;
-    --burgundy-light: #6A2535;
-    --cream-white: #F7EEE6;
+    --navy: #143362;
+    --eggshell: #F0EAD6;
+    --navy-light: #2F5490;
+    --eggshell-light: #F8F5EC;
     --text-muted: #806C68;
-    --border-color: rgba(67, 1, 16, 0.2);
+    --border-color: rgba(20, 51, 98, 0.2);
 
     --heading-font: "Playfair Display", serif;
     --body-font: "DM Sans", sans-serif;
@@ -27,8 +27,8 @@ html {
 }
 
 body {
-    background-color: var(--ivory);
-    color: var(--burgundy);
+    background-color: var(--eggshell);
+    color: var(--navy);
     font-family: var(--body-font);
     overflow-x: hidden;
 }
@@ -70,8 +70,8 @@ img {
 
     padding: 13px 25px;
 
-    background-color: #FBF8F5;
-    color: var(--burgundy);
+    background-color: #FAF8F0;
+    color: var(--navy);
     box-shadow: 0 4px 50px rgba(0, 0, 0, 0.25);
 
     text-decoration: none;
@@ -79,7 +79,7 @@ img {
     transition: color 0.4s ease;
 }
 
-/* Burgundy color fill */
+/* Navy color fill */
 
 .nav-links a::before,
 .hero-link::before,
@@ -90,7 +90,7 @@ img {
     position: absolute;
     inset: 0;
 
-    background-color: var(--burgundy);
+    background-color: var(--navy);
 
     transform: scaleX(0);
     transform-origin: left;
@@ -115,7 +115,7 @@ img {
 .filter-btn:hover,
 .contact-item a:hover {
 
-    color: var(--ivory);
+    color: var(--eggshell);
 }
 
 /* ========================================
@@ -129,8 +129,8 @@ img {
     height: 100vh;
     height: 100svh;
 
-    background-color: var(--burgundy);
-    color: var(--ivory);
+    background-color: var(--navy);
+    color: var(--eggshell);
 
     display: flex;
     align-items: center;
@@ -168,7 +168,7 @@ img {
     position: sticky;
     top: 0;
     z-index: 100;
-    background-color: #EEE4DA;
+    background-color: var(--eggshell);
 }
 
 .site-nav {
@@ -207,8 +207,8 @@ main section[id] {
 
 /* Current page: same size as the other pills, shown filled */
 .nav-links a[aria-current="page"] {
-    background-color: var(--burgundy);
-    color: var(--ivory);
+    background-color: var(--navy);
+    color: var(--eggshell);
 }
 /* ========================================
    4. HERO SECTION
@@ -251,7 +251,7 @@ main section[id] {
 .hero-content h1 span,
 .projects-hero h1 span,
 .contact-header h1 span {
-    color: var(--burgundy-light);
+    color: var(--navy-light);
 }
 
 .hero-description {
@@ -343,7 +343,7 @@ main section[id] {
 }
 
 .about-text span {
-    color: var(--burgundy);
+    color: var(--navy);
     font-weight: 600;
 }
 
@@ -510,8 +510,8 @@ main section[id] {
 }
 
 .filter-btn.active {
-    background-color: var(--burgundy);
-    color: var(--ivory);
+    background-color: var(--navy);
+    color: var(--eggshell);
 }
 
 
@@ -534,7 +534,7 @@ main section[id] {
     width: 100%;
     overflow: hidden;
     border-radius: 5px;
-    background-color: var(--cream-white);
+    background-color: var(--eggshell-light);
 }
 
 .project-image img {
@@ -588,7 +588,7 @@ main section[id] {
     padding: 7px 13px;
 
     font-size: 15px;
-    color: var(--burgundy);
+    color: var(--navy);
 }
 
 
@@ -792,8 +792,8 @@ main section[id] {
     inset: 0;
     z-index: 2000;
 
-    background-color: var(--burgundy);
-    color: var(--ivory);
+    background-color: var(--navy);
+    color: var(--eggshell);
 
     display: flex;
     align-items: center;
@@ -849,12 +849,12 @@ main section[id] {
 }
 
 .cs-tinted {
-    background-color: var(--cream-white);
+    background-color: var(--eggshell-light);
 }
 
 .cs-dark {
-    background-color: var(--burgundy);
-    color: var(--ivory);
+    background-color: var(--navy);
+    color: var(--eggshell);
 }
 
 .cs-split {
@@ -889,7 +889,7 @@ main section[id] {
 .cs-p {
     font-size: 16px;
     line-height: 1.8;
-    color: var(--burgundy-light);
+    color: var(--navy-light);
 }
 
 .cs-intro {
@@ -900,7 +900,7 @@ main section[id] {
 .cs-sm {
     font-size: 15px;
     line-height: 1.7;
-    color: var(--burgundy-light);
+    color: var(--navy-light);
 }
 
 .cs-muted {
@@ -934,7 +934,7 @@ main section[id] {
 }
 
 .cs-back:hover {
-    border-color: var(--burgundy);
+    border-color: var(--navy);
 }
 
 .cs-hero h1 {
@@ -951,7 +951,7 @@ main section[id] {
     margin-bottom: 45px;
     font-size: 17px;
     line-height: 1.8;
-    color: var(--burgundy-light);
+    color: var(--navy-light);
 }
 
 .cs-meta {
@@ -998,8 +998,8 @@ main section[id] {
     overflow: hidden;
     background-color: #EDF2F8;
     box-shadow:
-        0 0 0 8px var(--burgundy),
-        0 24px 48px rgba(67, 1, 16, 0.18);
+        0 0 0 8px var(--navy),
+        0 24px 48px rgba(20, 51, 98, 0.18);
 }
 
 .cs-phone iframe {
@@ -1039,14 +1039,14 @@ main section[id] {
 /* Cards contrast with the section behind them */
 
 .cs-card {
-    background-color: var(--cream-white);
+    background-color: var(--eggshell-light);
     border: 1px solid var(--border-color);
     border-radius: 5px;
     padding: 28px;
 }
 
 .cs-tinted .cs-card {
-    background-color: var(--ivory);
+    background-color: var(--eggshell);
 }
 
 .cs-card-statement {
@@ -1060,9 +1060,9 @@ main section[id] {
 }
 
 .cs-tinted .cs-card-dark {
-    background-color: var(--burgundy);
-    border-color: var(--burgundy);
-    color: var(--ivory);
+    background-color: var(--navy);
+    border-color: var(--navy);
+    color: var(--eggshell);
 }
 
 .cs-stat {
@@ -1095,8 +1095,8 @@ main section[id] {
     width: 28px;
     height: 28px;
     border-radius: 50%;
-    background-color: var(--burgundy);
-    color: var(--ivory);
+    background-color: var(--navy);
+    color: var(--eggshell);
     font-size: 15px;
     font-weight: 600;
     display: flex;
@@ -1178,11 +1178,11 @@ main section[id] {
 }
 
 .cs-insight em {
-    border-bottom: 1px solid rgba(238, 228, 218, 0.4);
+    border-bottom: 1px solid rgba(240, 234, 214, 0.4);
 }
 
 .cs-need {
-    border: 1px solid rgba(238, 228, 218, 0.25);
+    border: 1px solid rgba(240, 234, 214, 0.25);
     border-radius: 5px;
     padding: 26px;
 }
@@ -1247,7 +1247,7 @@ main section[id] {
     font-size: 15px;
     line-height: 1.6;
     text-align: left;
-    color: var(--burgundy-light);
+    color: var(--navy-light);
 }
 
 .cs-table th,
@@ -1256,8 +1256,8 @@ main section[id] {
 }
 
 .cs-table thead th {
-    background-color: var(--burgundy);
-    color: var(--ivory);
+    background-color: var(--navy);
+    color: var(--eggshell);
     font-size: 15px;
     font-weight: 600;
     letter-spacing: 2px;
@@ -1271,7 +1271,7 @@ main section[id] {
 .cs-table tbody th {
     width: 22%;
     font-weight: 600;
-    color: var(--burgundy);
+    color: var(--navy);
 }
 
 /* End of page */
@@ -1300,7 +1300,7 @@ main section[id] {
 }
 
 .project-link:focus-visible {
-    outline: 2px solid var(--burgundy);
+    outline: 2px solid var(--navy);
     outline-offset: 6px;
 }
 
@@ -1327,8 +1327,8 @@ main section[id] {
     aspect-ratio: 390 / 844;
     border-radius: 16px;
     box-shadow:
-        0 0 0 5px var(--burgundy),
-        0 18px 36px rgba(67, 1, 16, 0.18);
+        0 0 0 5px var(--navy),
+        0 18px 36px rgba(20, 51, 98, 0.18);
 }
 
 .project-cover .cs-phone:nth-child(2) {
@@ -1564,7 +1564,7 @@ main section[id] {
     padding: 10px 22px 10px 10px;
     border: 1px solid var(--border-color);
     border-radius: 999px;
-    background-color: var(--cream-white);
+    background-color: var(--eggshell-light);
     white-space: nowrap;
 }
 
@@ -1577,7 +1577,7 @@ main section[id] {
 
 .tool-item span {
     font-size: 15px;
-    color: var(--burgundy);
+    color: var(--navy);
 }
 
 @keyframes tools-roll {
@@ -1685,7 +1685,7 @@ main section[id] {
 
 /* ========================================
    NAV SWITCH
-   The four links sit in one rounded track; a burgundy thumb
+   The four links sit in one rounded track; a navy thumb
    (added by script.js) slides to the active section
 ======================================== */
 
@@ -1694,7 +1694,7 @@ main section[id] {
     gap: 6px;
     padding: 6px;
     border-radius: 999px;
-    background-color: #FBF8F5;
+    background-color: #FAF8F0;
     box-shadow: 0 4px 50px rgba(0, 0, 0, 0.25);
 }
 
@@ -1713,15 +1713,15 @@ main section[id] {
 }
 
 .nav-links a:hover {
-    color: var(--burgundy);
-    background-color: rgba(67, 1, 16, 0.07);
+    color: var(--navy);
+    background-color: rgba(20, 51, 98, 0.07);
 }
 
 /* Without the thumb (script not loaded) the active link is filled */
 .nav-links a[aria-current="page"],
 .nav-links a[aria-current="page"]:hover {
-    background-color: var(--burgundy);
-    color: var(--ivory);
+    background-color: var(--navy);
+    color: var(--eggshell);
 }
 
 /* With the thumb, the thumb is the fill */
@@ -1738,7 +1738,7 @@ main section[id] {
     width: 0;
     z-index: 0;
     border-radius: 999px;
-    background-color: var(--burgundy);
+    background-color: var(--navy);
     opacity: 0;
     pointer-events: none;
     transition:
@@ -1779,4 +1779,19 @@ main section[id] {
         transition: opacity 0.2s ease;
     }
 
+}
+
+
+/* ========================================
+   ABOUT ME AS THE FIRST SECTION (HOME PAGE)
+======================================== */
+
+main > .about-section:first-child {
+    padding-top: 70px;
+}
+
+@media (max-width: 600px) {
+    main > .about-section:first-child {
+        padding-top: 40px;
+    }
 }
