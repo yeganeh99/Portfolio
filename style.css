@@ -2064,3 +2064,30 @@ main > .about-section:first-child {
         animation: none;
     }
 }
+
+
+/* ========================================
+   "VIEW CASE STUDY" BUTTON ON PROJECT CARDS
+   The whole card is the link, so the button
+   fills navy when the card is hovered or focused.
+======================================== */
+
+.view-case {
+    margin-top: 28px;
+}
+
+.project-link:hover .view-case::before,
+.project-link:focus-visible .view-case::before {
+    transform: scaleX(1);
+}
+
+.project-link:hover .view-case,
+.project-link:focus-visible .view-case {
+    color: var(--eggshell);
+}
+
+.project-link:hover .view-case span,
+.project-link:focus-visible .view-case span {
+    display: inline-block;
+    transform: translate(4px, -4px);
+}
