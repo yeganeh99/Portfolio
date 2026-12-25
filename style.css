@@ -2043,3 +2043,24 @@ main > .about-section:first-child {
         font-size: 38px;
     }
 }
+
+
+/* ========================================
+   ABOUT PHOTO: GENTLE BOUNCE
+======================================== */
+
+@keyframes about-photo-bounce {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-12px); }
+}
+
+.about-image--cutout img {
+    animation: about-photo-bounce 3s ease-in-out infinite;
+    will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-image--cutout img {
+        animation: none;
+    }
+}
