@@ -15,7 +15,7 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="style.css?v=20">
+    <link rel="stylesheet" href="style.css?v=23">
 
     <!-- JavaScript -->
     <script src="script.js?v=6" defer></script>
@@ -58,13 +58,18 @@
         <!-- ABOUT ME -->
         <section class="about-section" id="about">
 
-            <div class="about-image">
+            <div class="about-image about-image--cutout">
 
-                <img
-                    src="Image/yeganeh-portrait-2.jpg"
-                    alt="Portrait of Yeganeh Ghasemi"
-                    fetchpriority="high"
-                >
+                <picture>
+                    <source srcset="Image/yeganeh-portrait-drip.webp" type="image/webp">
+                    <img
+                        src="Image/yeganeh-portrait-drip.png"
+                        alt="Portrait of Yeganeh Ghasemi"
+                        width="1100"
+                        height="1375"
+                        fetchpriority="high"
+                    >
+                </picture>
 
             </div>
 
@@ -73,17 +78,22 @@
                 <p class="section-label">01 / ABOUT ME</p>
 
                 <h2>
-                    Hi there,<br>
+                    Hi,<br>
                     I'm Yeganeh.
                 </h2>
 
                 <p class="about-text">
-                    I'm Yeganeh Ghasemi, a Product Manager & UX Designer
-                    focused on crafting thoughtful digital experiences
-                    shaped around people. I combine
-                    <span>strategy</span> with
-                    <span>user-first design</span> to turn ideas into
-                    clear, meaningful products.
+                    A UX designer with a background in <span>psychology</span>
+                    and three years of experience in <span>product management</span>.
+                </p>
+
+                <p class="about-text">
+                    My psychology background helps me understand users' needs,
+                    motivations, and behaviors. My product management experience
+                    helps me identify the right problems and find solutions that
+                    balance user needs with business goals. Through my design skills
+                    and graduate studies in <span>Digital Media Arts and Engineering</span>,
+                    I turn those solutions into intuitive digital experiences.
                 </p>
 
             </div>
