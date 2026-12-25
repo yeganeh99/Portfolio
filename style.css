@@ -2015,3 +2015,31 @@ main > .about-section:first-child {
     height: 0.6em;
     margin-right: -0.05em;
 }
+
+
+/* ========================================
+   HEADING WEIGHT AND SIZE TWEAKS
+======================================== */
+
+/* Cutive Mono has a single weight, so a thin stroke makes it bolder */
+.about-content h2,
+.contact-header h1 {
+    -webkit-text-stroke: 0.028em currentColor;
+    paint-order: stroke fill;
+}
+
+/* Larger section titles */
+.selected-work-header h2,
+.expertise-header h2,
+.career-header h2 {
+    font-size: clamp(42px, 4vw, 56px);
+    line-height: 1.2;
+}
+
+@media (max-width: 600px) {
+    .selected-work-header h2,
+    .expertise-header h2,
+    .career-header h2 {
+        font-size: 38px;
+    }
+}
