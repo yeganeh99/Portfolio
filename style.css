@@ -1988,3 +1988,30 @@ main > .about-section:first-child {
         font-size: 15px;
     }
 }
+
+
+/* ========================================
+   SPLASH ICON BESIDE EVERY SECTION TITLE
+======================================== */
+
+.about-content h2::before,
+.selected-work-header h2::before,
+.expertise-header h2::before,
+.career-header h2::before,
+.contact-header h1::before {
+    content: "";
+    display: inline-block;
+    width: 0.8em;
+    height: 0.8em;
+    margin-right: 0.3em;
+    vertical-align: -0.02em;
+    background: url("Assets/splash.png") center / contain no-repeat;
+}
+
+/* the mono hero headings are larger, so the splash is a bit smaller relative to them */
+.about-content h2::before,
+.contact-header h1::before {
+    width: 0.6em;
+    height: 0.6em;
+    margin-right: -0.05em;
+}
