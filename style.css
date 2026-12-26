@@ -2091,3 +2091,91 @@ main > .about-section:first-child {
     display: inline-block;
     transform: translate(4px, -4px);
 }
+
+
+/* ========================================
+   TIGHTER, EVEN SECTION SPACING
+   Every section gets the same top and bottom padding
+   (about 35-40% less than before).
+======================================== */
+
+.about-section,
+.projects-section.selected-work,
+.expertise-section,
+.career-section,
+.contact-section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+main > .about-section:first-child {
+    padding-top: 60px;
+}
+
+.contact-section {
+    padding-bottom: 100px;
+}
+
+.selected-work-header,
+.expertise-header {
+    margin-bottom: 40px;
+}
+
+.career-header {
+    margin-bottom: 45px;
+}
+
+.career-item {
+    padding: 32px 0;
+}
+
+.contact-details {
+    margin-top: 60px;
+}
+
+@media (max-width: 600px) {
+
+    .about-section,
+    .projects-section.selected-work,
+    .expertise-section,
+    .career-section,
+    .contact-section {
+        padding-top: 56px;
+        padding-bottom: 56px;
+    }
+
+    main > .about-section:first-child {
+        padding-top: 36px;
+    }
+
+    .contact-section {
+        padding-bottom: 72px;
+    }
+
+    .contact-details {
+        margin-top: 45px;
+    }
+}
+
+
+/* ========================================
+   CAREER: ROLE HIGHLIGHTS (bullet list)
+======================================== */
+
+.career-highlights {
+    margin-top: 14px;
+    padding-left: 18px;
+    max-width: 60ch;
+
+    font-size: 16px;
+    line-height: 1.6;
+    color: #534441;
+}
+
+.career-highlights li + li {
+    margin-top: 6px;
+}
+
+.career-highlights li::marker {
+    color: var(--navy);
+}
