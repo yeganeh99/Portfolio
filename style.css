@@ -2179,3 +2179,17 @@ main > .about-section:first-child {
 .career-highlights li::marker {
     color: var(--navy);
 }
+
+
+/* ========================================
+   ABOUT PHOTO: VERY SMOOTH LAYERED SHADOW
+   Three soft layers (tight, medium, wide) blend into
+   one gradual shadow that follows the drip outline.
+======================================== */
+
+.about-image--cutout img {
+    filter:
+        drop-shadow(0 6px 12px rgba(20, 51, 98, 0.05))
+        drop-shadow(0 18px 36px rgba(20, 51, 98, 0.07))
+        drop-shadow(0 40px 70px rgba(20, 51, 98, 0.09));
+}
