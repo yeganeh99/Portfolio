@@ -336,7 +336,7 @@ window.addEventListener("load", () => {
 
 const sectionLinks = document.querySelectorAll('.nav-links a[href^="#"]');
 
-const trackedSections = ["about", "projects", "resume", "career", "contact"]
+const trackedSections = ["about", "projects", "career", "contact"]
     .map(id => document.getElementById(id))
     .filter(Boolean);
 
